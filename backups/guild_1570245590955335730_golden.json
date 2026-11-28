@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-28T16:01:22.430521+00:00",
+  "exported_at": "2026-11-28T16:06:25.720254+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 2B KINGMC",
@@ -357,7 +357,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 3146768,
           "deny": 0
@@ -404,7 +404,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 519232,
           "deny": 0
@@ -459,7 +459,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -522,7 +522,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -561,7 +561,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -616,7 +616,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 519232,
           "deny": 0
@@ -687,7 +687,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -737,7 +737,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 3146768,
           "deny": 0
@@ -765,7 +765,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 3146768,
           "deny": 0
@@ -793,7 +793,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 3146768,
           "deny": 0
@@ -821,7 +821,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 3146768,
           "deny": 0
@@ -849,7 +849,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 3146768,
           "deny": 0
@@ -901,7 +901,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 519232,
           "deny": 0
@@ -961,7 +961,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 519232,
           "deny": 0
@@ -1021,7 +1021,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 519232,
           "deny": 0
@@ -1081,7 +1081,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 519232,
           "deny": 0
@@ -1141,7 +1141,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 519232,
           "deny": 0
@@ -1177,7 +1177,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 519232,
           "deny": 0
@@ -1237,7 +1237,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -1305,7 +1305,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -1365,7 +1365,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -1417,7 +1417,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -1469,7 +1469,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -1513,7 +1513,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -1589,7 +1589,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -1633,7 +1633,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -1685,7 +1685,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -1737,7 +1737,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -1797,7 +1797,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 519232,
           "deny": 0
@@ -1849,7 +1849,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -1909,7 +1909,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 519232,
           "deny": 0
@@ -1977,7 +1977,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -2045,7 +2045,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -2113,7 +2113,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -2181,7 +2181,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 388160,
           "deny": 0
@@ -2225,7 +2225,7 @@
         {
           "kind": "role",
           "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
+          "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
           "allow": 125952,
           "deny": 0
@@ -2705,7 +2705,7 @@
       "1533526390614528025": 36000000000
     },
     "ticket_guild_total_counters": {
-      "1570245590955335730": 24
+      "1570245590955335730": 25
     },
     "welcome_stats_channels": {
       "1570245590955335730": {
@@ -2728,5 +2728,5 @@
     "revenue_total": 0,
     "revenue_transactions": []
   },
-  "backup_reason": "role_update"
+  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
 }
