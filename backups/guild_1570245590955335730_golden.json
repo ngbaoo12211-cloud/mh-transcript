@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-28T16:11:38.541386+00:00",
+  "exported_at": "2026-11-28T16:17:03.998653+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 2B KINGMC",
@@ -2676,7 +2676,8 @@
     ],
     "giveaways": {},
     "ticket_owners": {
-      "1576256550836637879": 1533526390614528025
+      "1576256550836637879": 1533526390614528025,
+      "1576270698790264973": 1549059704960065594
     },
     "sticky_channels": {
       "1576229419754725426": {
@@ -2706,7 +2707,7 @@
       "1533526390614528025": 36000000000
     },
     "ticket_guild_total_counters": {
-      "1570245590955335730": 25
+      "1570245590955335730": 26
     },
     "welcome_stats_channels": {
       "1570245590955335730": {
@@ -2729,5 +2730,5 @@
     "revenue_total": 0,
     "revenue_transactions": []
   },
-  "backup_reason": "channel_update_📊・Members: 115"
+  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
 }
