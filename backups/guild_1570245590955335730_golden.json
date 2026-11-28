@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-28T19:53:02.299777+00:00",
+  "exported_at": "2026-11-28T23:34:45.633841+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 2B KINGMC",
@@ -806,7 +806,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 32",
+      "name": "⭐・Số Legit: 33",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1430,7 +1430,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・32-legit｜vouch-legit",
+      "name": "⭐・33-legit｜vouch-legit",
       "position": 11,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2246,7 +2246,7 @@
   ],
   "store_data": {
     "order_count": 35,
-    "legit_count": 32,
+    "legit_count": 33,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -2710,6 +2710,12 @@
         "customer_id": 1529898460172648600,
         "content": "+1 legit <@1037272270734901298> 500m",
         "created_at": "2026-11-28T16:42:44.779929+00:00"
+      },
+      {
+        "index": 33,
+        "customer_id": 1533526390614528025,
+        "content": "+1 legit <@1037272270734901298> elytra",
+        "created_at": "2026-11-28T23:34:41.526634+00:00"
       }
     ],
     "giveaways": {},
@@ -2721,7 +2727,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1576277180109820065,
+        "message_id": 1576380851468632225,
         "enabled": true
       }
     },
@@ -2763,7 +2769,7 @@
       "1570245590955335730": {
         "customers": 20,
         "vip": 6,
-        "legits": 32,
+        "legits": 33,
         "orders": 35
       }
     },
@@ -2784,5 +2790,5 @@
       }
     ]
   },
-  "backup_reason": "startup_snapshot"
+  "backup_reason": "channel_update_⭐・33-legit｜vouch-legit"
 }
