@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-28T16:35:43.976135+00:00",
+  "exported_at": "2026-11-28T16:42:48.971244+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 2B KINGMC",
@@ -805,7 +805,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 31",
+      "name": "⭐・Số Legit: 32",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1429,7 +1429,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・31-legit｜vouch-legit",
+      "name": "⭐・32-legit｜vouch-legit",
       "position": 11,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -1462,17 +1462,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         }
@@ -2245,7 +2245,7 @@
   ],
   "store_data": {
     "order_count": 35,
-    "legit_count": 31,
+    "legit_count": 32,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -2542,6 +2542,20 @@
         "confirmed_at": "2026-11-28T16:17:30.441742+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-11-28T16:17:40.295584+00:00"
+      },
+      "MH36": {
+        "order_code": "MH36",
+        "san_pham": "500m",
+        "amount": 20000,
+        "memo": "500m BFRFNC",
+        "code6": "BFRFNC",
+        "customer_id": 1529898460172648600,
+        "created_by": 1037272270734901298,
+        "channel_id": 1576275396398293203,
+        "status": "Đang xử lý",
+        "created_at": "2026-11-28T16:39:14.524745+00:00",
+        "confirmed_by": 1037272270734901298,
+        "confirmed_at": "2026-11-28T16:42:16.829644+00:00"
       }
     },
     "legit_records": [
@@ -2689,6 +2703,12 @@
         "index": 29,
         "customer_id": 1492150916042981396,
         "restored_prenuke": true
+      },
+      {
+        "index": 32,
+        "customer_id": 1529898460172648600,
+        "content": "+1 legit <@1037272270734901298> 500m",
+        "created_at": "2026-11-28T16:42:44.779929+00:00"
       }
     ],
     "giveaways": {},
@@ -2699,7 +2719,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1576270956631163032,
+        "message_id": 1576277180109820065,
         "enabled": true
       }
     },
@@ -2741,7 +2761,7 @@
       "1570245590955335730": {
         "customers": 20,
         "vip": 6,
-        "legits": 31,
+        "legits": 32,
         "orders": 35
       }
     },
