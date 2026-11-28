@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-28T15:26:04.728647+00:00",
+  "exported_at": "2026-11-28T15:38:41.357620+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 2B KINGMC",
@@ -2190,11 +2190,11 @@
     {
       "old_id": 1576257867353165954,
       "kind": "text",
-      "name": "tiền",
+      "name": "💰・doanh-thu｜0đ",
       "position": 25,
       "parent_old_id": 1576233712851488858,
       "parent_name": "ʚ 🤖 ɞ ‧ staff control ‧₊˚",
-      "topic": "",
+      "topic": "💰 Sổ Cái Tổng Doanh Thu & Chi Tiết Từng Lần Giao Dịch — Tự động cộng dồn mỗi khi chốt đơn /done hoặc dùng /doanhthu",
       "nsfw": false,
       "slowmode_delay": 0,
       "overwrites": [
@@ -2207,26 +2207,10 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431098392642,
-          "role_name": "💼 ┊ Seller • Staff",
-          "managed": false,
-          "allow": 2147601408,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
-          "allow": 388160,
-          "deny": 0
-        },
-        {
-          "kind": "role",
           "target_id": 1572569429483593729,
           "role_name": "👑 ┊ Owner",
           "managed": false,
-          "allow": 388160,
+          "allow": 125952,
           "deny": 0
         },
         {
@@ -2234,7 +2218,15 @@
           "target_id": 1570245590980493367,
           "role_name": "</> ┊Developers",
           "managed": false,
-          "allow": 388160,
+          "allow": 125952,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
+          "allow": 125952,
           "deny": 0
         },
         {
@@ -2242,15 +2234,7 @@
           "target_id": 1576241318118690879,
           "role_name": "👑 ┊ MH-KingStore System",
           "managed": true,
-          "allow": 388160,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431509311508,
-          "role_name": "🔨 ┊ Mods",
-          "managed": false,
-          "allow": 2147601408,
+          "allow": 125952,
           "deny": 0
         }
       ]
@@ -2738,7 +2722,10 @@
         "legits": 30,
         "orders": 34
       }
-    }
+    },
+    "revenue_dashboard_msg_id": 1576261048846258277,
+    "revenue_total": 0,
+    "revenue_transactions": []
   },
   "backup_reason": "channel_update_ʚ 🤖 ɞ ‧ staff control ‧₊˚"
 }
