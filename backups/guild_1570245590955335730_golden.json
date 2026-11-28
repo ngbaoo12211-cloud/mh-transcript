@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-28T15:57:59.628741+00:00",
+  "exported_at": "2026-11-28T16:01:22.430521+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 2B KINGMC",
@@ -298,7 +298,7 @@
       "hoist": true,
       "mentionable": true,
       "permissions": 1239223234246,
-      "position": 31,
+      "position": 30,
       "member_ids": [
         1037272270734901298
       ]
@@ -310,7 +310,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 8864258447638527,
-      "position": 32,
+      "position": 31,
       "member_ids": []
     },
     {
@@ -936,19 +936,19 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569429483593729,
-          "role_name": "👑 ┊ Owner",
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
           "managed": false,
           "allow": 519232,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
+          "target_id": 1572569433237364829,
+          "role_name": "🔇 ┊ Muted",
           "managed": false,
-          "allow": 519232,
-          "deny": 0
+          "allow": 0,
+          "deny": 377959221312
         },
         {
           "kind": "role",
@@ -968,11 +968,11 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569433237364829,
-          "role_name": "🔇 ┊ Muted",
+          "target_id": 1572569429483593729,
+          "role_name": "👑 ┊ Owner",
           "managed": false,
-          "allow": 0,
-          "deny": 377959221312
+          "allow": 519232,
+          "deny": 0
         }
       ]
     },
@@ -996,9 +996,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 519232,
           "deny": 0
         },
@@ -1020,9 +1020,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore System",
+          "managed": true,
           "allow": 519232,
           "deny": 0
         },
@@ -1160,7 +1160,7 @@
       "old_id": 1576250182088265891,
       "kind": "text",
       "name": "🎁・giveaway",
-      "position": 24,
+      "position": 6,
       "parent_old_id": 1576207826592989274,
       "parent_name": "=========== NOTICE ===========",
       "topic": "🎁 Sự kiện Giveaway tri ân thành viên MH-King Store — Bấm nút hoặc thả Reaction để tham gia!",
@@ -1173,30 +1173,6 @@
           "role_name": "@everyone",
           "allow": 2147550272,
           "deny": 377957255168
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569429483593729,
-          "role_name": "👑 ┊ Owner",
-          "managed": false,
-          "allow": 519232,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
-          "allow": 519232,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431098392642,
-          "role_name": "💼 ┊ Seller • Staff",
-          "managed": false,
-          "allow": 388160,
-          "deny": 0
         },
         {
           "kind": "role",
@@ -1213,42 +1189,6 @@
           "managed": false,
           "allow": 0,
           "deny": 377959221312
-        }
-      ]
-    },
-    {
-      "old_id": 1576229148224000180,
-      "kind": "text",
-      "name": "👑・kingsmp",
-      "position": 6,
-      "parent_old_id": 1576224251382595815,
-      "parent_name": "==========  SHOP/STOCK ==========",
-      "topic": "",
-      "nsfw": false,
-      "slowmode_delay": 0,
-      "overwrites": [
-        {
-          "kind": "everyone",
-          "target_id": 1570245590955335730,
-          "role_name": "@everyone",
-          "allow": 2147550208,
-          "deny": 377957255232
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569429483593729,
-          "role_name": "👑 ┊ Owner",
-          "managed": false,
-          "allow": 388160,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
-          "allow": 388160,
-          "deny": 0
         },
         {
           "kind": "role",
@@ -1260,18 +1200,26 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore System",
-          "managed": true,
-          "allow": 388160,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
+          "allow": 519232,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569429483593729,
+          "role_name": "👑 ┊ Owner",
+          "managed": false,
+          "allow": 519232,
           "deny": 0
         }
       ]
     },
     {
-      "old_id": 1576228973107617833,
+      "old_id": 1576229148224000180,
       "kind": "text",
-      "name": "🍩・donutsmp",
+      "name": "👑・kingsmp",
       "position": 7,
       "parent_old_id": 1576224251382595815,
       "parent_name": "==========  SHOP/STOCK ==========",
@@ -1288,11 +1236,55 @@
         },
         {
           "kind": "role",
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore System",
+          "managed": true,
+          "allow": 388160,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431098392642,
+          "role_name": "💼 ┊ Seller • Staff",
+          "managed": false,
+          "allow": 388160,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
+          "allow": 388160,
+          "deny": 0
+        },
+        {
+          "kind": "role",
           "target_id": 1572569429483593729,
           "role_name": "👑 ┊ Owner",
           "managed": false,
           "allow": 388160,
           "deny": 0
+        }
+      ]
+    },
+    {
+      "old_id": 1576228973107617833,
+      "kind": "text",
+      "name": "🍩・donutsmp",
+      "position": 8,
+      "parent_old_id": 1576224251382595815,
+      "parent_name": "==========  SHOP/STOCK ==========",
+      "topic": "",
+      "nsfw": false,
+      "slowmode_delay": 0,
+      "overwrites": [
+        {
+          "kind": "everyone",
+          "target_id": 1570245590955335730,
+          "role_name": "@everyone",
+          "allow": 2147550208,
+          "deny": 377957255232
         },
         {
           "kind": "role",
@@ -1315,6 +1307,14 @@
           "target_id": 1576241318118690879,
           "role_name": "👑 ┊ MH-KingStore System",
           "managed": true,
+          "allow": 388160,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569429483593729,
+          "role_name": "👑 ┊ Owner",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         }
@@ -2192,7 +2192,7 @@
       "old_id": 1576257867353165954,
       "kind": "text",
       "name": "💰・doanh-thu｜0đ",
-      "position": 25,
+      "position": 24,
       "parent_old_id": 1576233712851488858,
       "parent_name": "ʚ 🤖 ɞ ‧ staff control ‧₊˚",
       "topic": "💰 Sổ Cái Tổng Doanh Thu & Chi Tiết Từng Lần Giao Dịch — Tự động cộng dồn mỗi khi chốt đơn /done hoặc dùng /doanhthu",
@@ -2205,14 +2205,6 @@
           "role_name": "@everyone",
           "allow": 0,
           "deny": 1024
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569429483593729,
-          "role_name": "👑 ┊ Owner",
-          "managed": false,
-          "allow": 125952,
-          "deny": 0
         },
         {
           "kind": "role",
@@ -2235,6 +2227,14 @@
           "target_id": 1576241318118690879,
           "role_name": "👑 ┊ MH-KingStore System",
           "managed": true,
+          "allow": 125952,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569429483593729,
+          "role_name": "👑 ┊ Owner",
+          "managed": false,
           "allow": 125952,
           "deny": 0
         }
@@ -2728,5 +2728,5 @@
     "revenue_total": 0,
     "revenue_transactions": []
   },
-  "backup_reason": "startup_snapshot"
+  "backup_reason": "role_update"
 }
