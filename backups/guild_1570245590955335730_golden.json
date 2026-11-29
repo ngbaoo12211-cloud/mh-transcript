@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-29T11:54:01.116405+00:00",
+  "exported_at": "2026-11-29T12:00:38.073812+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -318,7 +318,8 @@
         1575610788897366026,
         1201108178935480404,
         1388468024276684994,
-        1277564223068831777
+        1277564223068831777,
+        1306497488454422549
       ]
     },
     {
@@ -863,7 +864,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 245",
+      "name": "📊・Members: 246",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -2882,8 +2883,10 @@
         "customer_id": 1113238171640139918,
         "created_by": 1037272270734901298,
         "channel_id": 1576566003633094806,
-        "status": "Chờ thanh toán",
-        "created_at": "2026-11-29T11:50:56.230386+00:00"
+        "status": "Đang xử lý",
+        "created_at": "2026-11-29T11:50:56.230386+00:00",
+        "confirmed_by": 1037272270734901298,
+        "confirmed_at": "2026-11-29T12:00:29.356187+00:00"
       }
     },
     "legit_records": [
@@ -3229,5 +3232,5 @@
       }
     ]
   },
-  "backup_reason": "channel_update_💰・doanh-thu｜1295k"
+  "backup_reason": "channel_update_📊・Members: 246"
 }
