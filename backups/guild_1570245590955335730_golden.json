@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-29T03:37:04.034317+00:00",
+  "exported_at": "2026-11-29T03:41:57.478649+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -226,7 +226,8 @@
       "member_ids": [
         1392230296442634303,
         1145261278722527264,
-        1113238171640139918
+        1113238171640139918,
+        1409301363426463814
       ]
     },
     {
@@ -2070,9 +2071,9 @@
       "overwrites": []
     },
     {
-      "old_id": 1576441811319128274,
+      "old_id": 1576441826905161818,
       "kind": "voice",
-      "name": "Ấn để tạo voice",
+      "name": "🎵・music",
       "position": 6,
       "parent_old_id": 1576440601509888211,
       "parent_name": "========= VOICE =========",
@@ -2082,34 +2083,54 @@
       "overwrites": []
     },
     {
-      "old_id": 1576441826905161818,
+      "old_id": 1576442064617603276,
       "kind": "voice",
-      "name": "🎵・music",
-      "position": 7,
+      "name": "Join to Create",
+      "position": 8,
       "parent_old_id": 1576440601509888211,
       "parent_name": "========= VOICE =========",
       "bitrate": 64000,
       "user_limit": 0,
       "nsfw": false,
-      "overwrites": []
+      "overwrites": [
+        {
+          "kind": "member",
+          "target_id": 472911936951156740,
+          "allow": 18107409,
+          "deny": 0
+        }
+      ]
+    },
+    {
+      "old_id": 1576443055098044506,
+      "kind": "voice",
+      "name": "Kiếm Tiền Nuôi Gái !'s Channel",
+      "position": 9,
+      "parent_old_id": 1576440601509888211,
+      "parent_name": "========= VOICE =========",
+      "bitrate": 64000,
+      "user_limit": 0,
+      "nsfw": false,
+      "overwrites": [
+        {
+          "kind": "member",
+          "target_id": 472911936951156740,
+          "allow": 18107408,
+          "deny": 0
+        },
+        {
+          "kind": "member",
+          "target_id": 1037272270734901298,
+          "allow": 1049600,
+          "deny": 0
+        }
+      ]
     },
     {
       "old_id": 1576441494577877022,
       "kind": "text",
       "name": "🎥・stream",
       "position": 26,
-      "parent_old_id": 1576440601509888211,
-      "parent_name": "========= VOICE =========",
-      "topic": "",
-      "nsfw": false,
-      "slowmode_delay": 0,
-      "overwrites": []
-    },
-    {
-      "old_id": 1576441621103247361,
-      "kind": "text",
-      "name": "🎵・music",
-      "position": 27,
       "parent_old_id": 1576440601509888211,
       "parent_name": "========= VOICE =========",
       "topic": "",
