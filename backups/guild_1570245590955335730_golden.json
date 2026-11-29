@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-29T12:19:50.746772+00:00",
+  "exported_at": "2026-11-29T12:27:39.292715+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -319,7 +319,8 @@
         1388468024276684994,
         1277564223068831777,
         1306497488454422549,
-        1384353301444821012
+        1384353301444821012,
+        1438151520251150477
       ]
     },
     {
@@ -863,7 +864,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 245",
+      "name": "📊・Members: 247",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -947,7 +948,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 41",
+      "name": "⭐・Số Legit: 43",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1623,7 +1624,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・41-legit｜vouch-legit",
+      "name": "⭐・43-legit｜vouch-legit",
       "position": 12,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -1656,17 +1657,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         }
@@ -2888,6 +2889,20 @@
         "done_at": "2026-11-29T12:10:49.439910+00:00",
         "confirmed_by": 1037272270734901298,
         "confirmed_at": "2026-11-29T12:10:42.296965+00:00"
+      },
+      "MH45": {
+        "order_code": "MH45",
+        "san_pham": "228m",
+        "amount": 8000,
+        "memo": "228m JDNJMQ",
+        "code6": "JDNJMQ",
+        "customer_id": 1384353301444821012,
+        "created_by": 1037272270734901298,
+        "channel_id": 1576573388200349706,
+        "status": "Đang xử lý",
+        "created_at": "2026-11-29T12:20:18.665937+00:00",
+        "confirmed_by": 1037272270734901298,
+        "confirmed_at": "2026-11-29T12:23:55.557317+00:00"
       }
     },
     "legit_records": [
@@ -3125,7 +3140,7 @@
       "1570245590955335730": {
         "customers": 22,
         "vip": 6,
-        "legits": 41,
+        "legits": 43,
         "orders": 44
       },
       "1575012299914350652": {
@@ -3260,5 +3275,5 @@
       }
     ]
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "channel_update_📊・Members: 247"
 }
