@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MH-King Store • Bản Ghi Giao Dịch</title>
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/ngbaoo12211-cloud/mh-transcript/main/assets/logo.png">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+    <script id="vault-payload" type="application/json">{"iv": "c5d28abbf91ad36ce333cfbb56d0fde2", "ct": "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"}</script>
+    <style>
+        :root {
+            --bg: #07080c;
+            --surface: #0f1118;
+            --surface-sub: #161924;
+            --border: rgba(230, 189, 104, 0.22);
+            --border-soft: rgba(255, 255, 255, 0.08);
+            --border-hover: rgba(230, 189, 104, 0.55);
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --text-dim: #64748b;
+            --gold: #e6bd68;
+            --gold-bright: #f6d992;
+            --gold-dark: #9c7428;
+            --accent-green: #22c55e;
+            --danger: #ef4444;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+            line-height: 1.45;
+        }
+
+        .site-header {
+            width: 100%;
+            max-width: 960px;
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .header-logo {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 1px solid var(--border);
+            background: #050508;
+        }
+
+        .header-name {
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 0.01em;
+            color: #ffffff;
+        }
+
+        .header-badge {
+            font-size: 11px;
+            font-weight: 600;
+            background: rgba(230, 189, 104, 0.12);
+            border: 1px solid var(--border);
+            color: var(--gold-bright);
+            padding: 3px 9px;
+            border-radius: 6px;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .status-indicator {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .status-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: var(--accent-green);
+        }
+
+        .btn-discord {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: var(--surface-sub);
+            border: 1px solid var(--border-soft);
+            color: #e2e8f0;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 7px 13px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: border-color 0.15s, background-color 0.15s;
+        }
+        .btn-discord:hover {
+            background: #1c202e;
+            color: #ffffff;
+            border-color: var(--border-hover);
+        }
+        .btn-discord svg {
+            width: 14px;
+            height: 14px;
+            fill: currentColor;
+        }
+
+        .main-layout {
+            width: 100%;
+            max-width: 560px;
+            padding: 32px 16px 52px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .ticket-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .card-cover {
+            width: 100%;
+            height: 132px;
+            background-color: #090b10;
+            background-image: url('https://raw.githubusercontent.com/ngbaoo12211-cloud/mh-transcript/main/assets/vault-banner.png'), url('https://raw.githubusercontent.com/ngbaoo12211-cloud/mh-transcript/main/assets/vault-banner.png');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .card-cover::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(7, 8, 12, 0.05) 35%, var(--surface) 100%);
+        }
+
+        .card-content {
+            padding: 0 26px 26px;
+            position: relative;
+            margin-top: -38px;
+        }
+
+        .avatar-wrap {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+        .main-avatar {
+            width: 74px;
+            height: 74px;
+            border-radius: 18px;
+            border: 3px solid var(--surface);
+            outline: 1px solid var(--border);
+            background: #050508;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-header-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+        .meta-tag {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--gold-bright);
+            background: rgba(230, 189, 104, 0.12);
+            border: 1px solid var(--border);
+            padding: 3px 9px;
+            border-radius: 6px;
+        }
+        .meta-security {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 11px;
+            color: var(--text-dim);
+        }
+
+        .card-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: -0.015em;
+            margin-bottom: 6px;
+        }
+
+        .card-desc {
+            font-size: 13.5px;
+            line-height: 1.55;
+            color: var(--text-muted);
+            margin-bottom: 22px;
+        }
+
+        .form-block {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .form-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 11.5px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--text-muted);
+        }
+
+        .bar-tools {
+            display: flex;
+            gap: 8px;
+        }
+
+        .tool-btn {
+            background: var(--surface-sub);
+            border: 1px solid var(--border-soft);
+            color: var(--text-muted);
+            font-size: 11.5px;
+            font-weight: 500;
+            cursor: pointer;
+            padding: 4px 10px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            transition: border-color 0.15s, color 0.15s;
+        }
+        .tool-btn:hover {
+            color: var(--gold-bright);
+            border-color: var(--border-hover);
+        }
+
+        .pin-grid {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 8px;
+            cursor: pointer;
+        }
+
+        .pin-cell {
+            height: 52px;
+            background: var(--bg);
+            border: 1px solid var(--border-soft);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--gold-bright);
+            transition: border-color 0.12s, background-color 0.12s;
+        }
+
+        .pin-cell.filled {
+            border-color: var(--border);
+            background: var(--surface-sub);
+        }
+
+        .pin-cell.active {
+            border-color: var(--gold);
+            background: #121520;
+        }
+
+        .pin-cell.active:empty::after {
+            content: '';
+            width: 2px;
+            height: 20px;
+            background: var(--gold-bright);
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+
+        .real-input {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            width: 100%;
+            height: 100%;
+            cursor: pointer;
+            z-index: 10;
+        }
+
+        .error-box {
+            display: none;
+            align-items: center;
+            gap: 7px;
+            padding: 9px 12px;
+            border-radius: 8px;
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px solid rgba(239, 68, 68, 0.28);
+            color: #fca5a5;
+            font-size: 12.5px;
+            font-weight: 500;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 13px;
+            background: linear-gradient(135deg, #f3ce7b 0%, #d49d3b 100%);
+            color: #0b0c10;
+            border: none;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: opacity 0.15s, transform 0.12s;
+            margin-top: 4px;
+        }
+        .btn-submit:hover:not(:disabled) {
+            opacity: 0.94;
+            transform: translateY(-1px);
+        }
+        .btn-submit:disabled {
+            opacity: 0.35;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .btn-spinner {
+            display: none;
+            width: 16px;
+            height: 16px;
+            border: 2px solid rgba(0, 0, 0, 0.2);
+            border-top-color: #000;
+            border-radius: 50%;
+            animation: spin 0.6s linear infinite;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .thanks-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+        }
+        .thanks-card img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .info-card {
+            background: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            padding: 13px 12px;
+            text-align: left;
+        }
+
+        .info-icon {
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .info-title {
+            font-size: 12.5px;
+            font-weight: 600;
+            color: var(--gold-bright);
+            margin-bottom: 3px;
+        }
+
+        .info-desc {
+            font-size: 11.5px;
+            color: var(--text-dim);
+            line-height: 1.4;
+        }
+
+        .faq-card {
+            background: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 14px;
+            padding: 16px 18px;
+        }
+
+        .faq-heading {
+            font-size: 13px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .faq-item {
+            margin-bottom: 9px;
+            padding-bottom: 9px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 12px;
+            line-height: 1.5;
+        }
+        .faq-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .faq-q {
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-bottom: 2px;
+        }
+
+        .faq-a {
+            color: var(--text-dim);
+        }
+
+        .site-footer {
+            margin-top: auto;
+            width: 100%;
+            padding: 20px;
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-dim);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .shake {
+            animation: shake 0.32s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+        }
+        @keyframes shake {
+            10%, 90% { transform: translate3d(-2px, 0, 0); }
+            20%, 80% { transform: translate3d(3px, 0, 0); }
+            30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
+            40%, 60% { transform: translate3d(4px, 0, 0); }
+        }
+
+        @media (max-width: 600px) {
+            .info-grid { grid-template-columns: 1fr; }
+            .site-header { padding: 14px 16px; }
+            .header-badge { display: none; }
+            .card-content { padding: 0 18px 22px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="https://mh-transcript.vercel.app" class="header-brand">
+            <img class="header-logo" src="https://raw.githubusercontent.com/ngbaoo12211-cloud/mh-transcript/main/assets/logo.png" onerror="this.src='/assets/server-icon.png'" alt="MH-King Store">
+            <span class="header-name">MH-KING STORE</span>
+            <span class="header-badge">Transcript Vault</span>
+        </a>
+
+        <div class="header-right">
+            <div class="status-indicator">
+                <span class="status-dot"></span>
+                <span>Hệ thống online</span>
+            </div>
+            <a href="https://discord.com/channels/1570245590955335730" target="_blank" class="btn-discord">
+                <svg viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.929 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                <span>MH-King Store</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="main-layout">
+
+        <div class="ticket-card" id="ticketCard">
+            <div class="card-cover"></div>
+
+            <div class="card-content">
+                <div class="avatar-wrap">
+                    <img class="main-avatar" src="https://raw.githubusercontent.com/ngbaoo12211-cloud/mh-transcript/main/assets/logo.png" onerror="this.src='/assets/server-icon.png'" alt="MH-King Store">
+                </div>
+
+                <div class="card-header-meta">
+                    <span class="meta-tag">Bản Ghi Ticket</span>
+                    <span class="meta-security">Mã Hoá AES-256-CBC</span>
+                </div>
+
+                <h1 class="card-title">Mở Khoá Lịch Sử Hỗ Trợ</h1>
+                <p class="card-desc">
+                    Phiên trò chuyện tại <strong>MH-King Store</strong> đã được mã hoá bảo mật. Vui lòng nhập mã bảo vệ gồm <strong>6 ký tự</strong> được gửi kèm link để mở xem nội dung.
+                </p>
+
+                <div class="form-block">
+                    <div class="form-bar">
+                        <span>Mã bảo mật</span>
+                        <div class="bar-tools">
+                            <button type="button" class="tool-btn" id="btnPaste">Dán mã</button>
+                            <button type="button" class="tool-btn" id="btnMask"><span id="maskText">Ẩn mã</span></button>
+                        </div>
+                    </div>
+
+                    <div class="pin-grid" id="pinGrid">
+                        <div class="pin-cell active" data-idx="0"></div>
+                        <div class="pin-cell" data-idx="1"></div>
+                        <div class="pin-cell" data-idx="2"></div>
+                        <div class="pin-cell" data-idx="3"></div>
+                        <div class="pin-cell" data-idx="4"></div>
+                        <div class="pin-cell" data-idx="5"></div>
+                        <input
+                            type="text"
+                            id="realPinInput"
+                            class="real-input"
+                            maxlength="6"
+                            autocomplete="off"
+                            autocapitalize="characters"
+                            spellcheck="false"
+                            autofocus
+                        >
+                    </div>
+
+                    <div class="error-box" id="errorBox">
+                        <span id="errorText">Mã không chính xác. Quý khách vui lòng thử lại!</span>
+                    </div>
+
+                    <button id="btnSubmit" class="btn-submit" disabled>
+                        <span class="btn-spinner" id="btnSpinner"></span>
+                        <span id="btnText">Giải Mã Bản Ghi</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="thanks-card">
+            <img src="https://raw.githubusercontent.com/ngbaoo12211-cloud/mh-transcript/main/assets/transcript-thanks.png" onerror="this.src='/assets/thanks-banner.png'" alt="Cảm ơn quý khách MH-King Store" loading="eager">
+        </div>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="info-icon">🔒</div>
+                <div class="info-title">Mã Hoá Đầu Cuối</div>
+                <div class="info-desc">Lịch sử được bảo vệ bằng thuật toán AES-256 tiêu chuẩn cao, giải mã ngay trên trình duyệt.</div>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">⚡</div>
+                <div class="info-title">Vercel Edge Mượt</div>
+                <div class="info-desc">Tải tức thì tại mh-transcript.vercel.app, tối ưu mượt mà trên mọi thiết bị.</div>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">🛡️</div>
+                <div class="info-title">6 Mã Ngẫu Nhiên</div>
+                <div class="info-desc">Chỉ người nắm mã bảo mật 6 ký tự mới giải mã và xem được nội dung cuộc trò chuyện.</div>
+            </div>
+        </div>
+
+        <div class="faq-card">
+            <div class="faq-heading">
+                <span>Câu hỏi thường gặp</span>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">Lấy mã bảo mật 6 ký tự ở đâu?</div>
+                <div class="faq-a">Bot gửi kèm mã trong tin nhắn riêng (DM) hoặc ngay tại kênh ticket của bạn trước khi kênh đóng.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">Nếu tắt DM thì làm sao nhận mã?</div>
+                <div class="faq-a">Bot tự động đăng link và mã 6 ký tự thẳng vào kênh ticket trước khi đóng kênh.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">Cần hỗ trợ thêm về đơn hàng Minecraft?</div>
+                <div class="faq-a">Vui lòng quay lại Discord MH-King Store để mở ticket mới hoặc gửi +check &lt;mã đơn&gt;.</div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 MH-King Store • Minecraft Edition • mh-transcript.vercel.app</p>
+    </footer>
+
+    <script>
+        const realPinInput = document.getElementById('realPinInput');
+        const cells = document.querySelectorAll('.pin-cell');
+        const btnSubmit = document.getElementById('btnSubmit');
+        const btnText = document.getElementById('btnText');
+        const btnSpinner = document.getElementById('btnSpinner');
+        const errorBox = document.getElementById('errorBox');
+        const errorText = document.getElementById('errorText');
+        const ticketCard = document.getElementById('ticketCard');
+        const btnPaste = document.getElementById('btnPaste');
+        const btnMask = document.getElementById('btnMask');
+        const maskText = document.getElementById('maskText');
+
+        let isMasked = false;
+
+        function renderCells() {
+            const val = realPinInput.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+            realPinInput.value = val;
+            const chars = val.split('');
+
+            cells.forEach((cell, idx) => {
+                const c = chars[idx] || '';
+                cell.textContent = c ? (isMasked ? '•' : c) : '';
+                cell.classList.toggle('filled', Boolean(c));
+                cell.classList.toggle('active', (idx === chars.length && chars.length < 6) || (chars.length === 6 && idx === 5));
+            });
+
+            btnSubmit.disabled = chars.length !== 6;
+            hideError();
+
+            if (chars.length === 6) {
+                doDecrypt();
+            }
+        }
+
+        function hideError() {
+            errorBox.style.display = 'none';
+            ticketCard.classList.remove('shake');
+        }
+
+        function showError(msg) {
+            errorBox.style.display = 'flex';
+            errorText.textContent = msg || 'Mã không chính xác. Quý khách vui lòng thử lại!';
+            ticketCard.classList.remove('shake');
+            void ticketCard.offsetWidth;
+            ticketCard.classList.add('shake');
+        }
+
+        realPinInput.addEventListener('input', renderCells);
+        realPinInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' && realPinInput.value.length === 6) {
+                doDecrypt();
+            }
+        });
+
+        document.getElementById('pinGrid').addEventListener('click', () => {
+            realPinInput.focus();
+        });
+
+        btnPaste.addEventListener('click', async () => {
+            try {
+                const text = await navigator.clipboard.readText();
+                if (text) {
+                    const clean = text.trim().toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+                    if (clean) {
+                        realPinInput.value = clean;
+                        renderCells();
+                        realPinInput.focus();
+                    }
+                }
+            } catch (err) {
+                realPinInput.focus();
+            }
+        });
+
+        btnMask.addEventListener('click', () => {
+            isMasked = !isMasked;
+            maskText.textContent = isMasked ? 'Hiện mã' : 'Ẩn mã';
+            renderCells();
+            realPinInput.focus();
+        });
+
+        btnSubmit.addEventListener('click', doDecrypt);
+
+        let isRunning = false;
+        async function doDecrypt() {
+            if (isRunning || realPinInput.value.length !== 6) return;
+            const pass = realPinInput.value.trim().toUpperCase();
+
+            isRunning = true;
+            btnSubmit.disabled = true;
+            btnText.textContent = 'Đang giải mã...';
+            btnSpinner.style.display = 'inline-block';
+
+            await new Promise(r => setTimeout(r, 120));
+
+            try {
+                const payloadEl = document.getElementById('vault-payload');
+                const payload = JSON.parse(payloadEl.textContent);
+
+                const key = CryptoJS.SHA256(pass);
+                const iv = CryptoJS.enc.Hex.parse(payload.iv);
+                const decrypted = CryptoJS.AES.decrypt(payload.ct, key, { iv: iv });
+                const html = decrypted.toString(CryptoJS.enc.Utf8);
+
+                if (!html || html.length < 20) throw new Error('empty');
+
+                document.open();
+                document.write(html);
+                document.close();
+            } catch (err) {
+                showError('Mã khoá không chính xác. Quý khách vui lòng thử lại!');
+                realPinInput.value = '';
+                renderCells();
+                realPinInput.focus();
+            } finally {
+                isRunning = false;
+                btnText.textContent = 'Giải Mã Bản Ghi';
+                btnSpinner.style.display = 'none';
+                btnSubmit.disabled = realPinInput.value.length !== 6;
+            }
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const hash = window.location.hash.replace(/^#/, '');
+            const match = hash.match(/(?:pass=)?([A-Z0-9]{6})/i);
+            if (match) {
+                realPinInput.value = match[1].toUpperCase();
+                renderCells();
+                doDecrypt();
+            } else {
+                realPinInput.focus();
+                renderCells();
+            }
+        });
+    </script>
+</body>
+</html>
