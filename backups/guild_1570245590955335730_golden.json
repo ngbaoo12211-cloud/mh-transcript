@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-29T03:26:54.685945+00:00",
+  "exported_at": "2026-11-29T03:32:11.871370+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -701,6 +701,13 @@
           "deny": 0
         }
       ]
+    },
+    {
+      "old_id": 1576440601509888211,
+      "name": "======= VOICE =======",
+      "position": 7,
+      "nsfw": false,
+      "overwrites": []
     }
   ],
   "channels": [
@@ -1211,6 +1218,66 @@
           "target_id": 1572569431228420187,
           "role_name": "🛡️ ┊ Admins",
           "managed": false,
+          "allow": 519232,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569429483593729,
+          "role_name": "👑 ┊ Owner",
+          "managed": false,
+          "allow": 519232,
+          "deny": 0
+        }
+      ]
+    },
+    {
+      "old_id": 1576439618923139114,
+      "kind": "text",
+      "name": "📄・invite-tracker",
+      "position": 25,
+      "parent_old_id": 1576207826592989274,
+      "parent_name": "=========== NOTICE ===========",
+      "topic": "",
+      "nsfw": false,
+      "slowmode_delay": 0,
+      "overwrites": [
+        {
+          "kind": "everyone",
+          "target_id": 1570245590955335730,
+          "role_name": "@everyone",
+          "allow": 2147550272,
+          "deny": 377957255168
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
+          "allow": 519232,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569433237364829,
+          "role_name": "🔇 ┊ Muted",
+          "managed": false,
+          "allow": 0,
+          "deny": 377959221312
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431098392642,
+          "role_name": "💼 ┊ Seller • Staff",
+          "managed": false,
+          "allow": 388160,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 519232,
           "deny": 0
         },
@@ -2825,5 +2892,5 @@
       }
     ]
   },
-  "backup_reason": "role_create_Invite Tracker"
+  "backup_reason": "channel_create_======= VOICE ======="
 }
