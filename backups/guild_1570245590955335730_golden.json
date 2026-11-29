@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-29T03:33:46.112229+00:00",
+  "exported_at": "2026-11-29T03:35:31.049894+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -2058,6 +2058,18 @@
       ]
     },
     {
+      "old_id": 1576441296111796305,
+      "kind": "voice",
+      "name": "🎮・games",
+      "position": 5,
+      "parent_old_id": 1576440601509888211,
+      "parent_name": "========= VOICE =========",
+      "bitrate": 64000,
+      "user_limit": 0,
+      "nsfw": false,
+      "overwrites": []
+    },
+    {
       "old_id": 1576233772347691139,
       "kind": "text",
       "name": "staff-chat",
@@ -2890,5 +2902,5 @@
       }
     ]
   },
-  "backup_reason": "channel_update_========= VOICE ========="
+  "backup_reason": "owner_channel_delete"
 }
