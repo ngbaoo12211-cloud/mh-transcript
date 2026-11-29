@@ -1,9 +1,9 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-29T03:15:56.136448+00:00",
+  "exported_at": "2026-11-29T03:26:54.685945+00:00",
   "guild": {
     "old_id": 1570245590955335730,
-    "name": "MH-KING STORE | GIVE 2B KINGMC",
+    "name": "MH-KING STORE | GIVE 3B KINGMC",
     "everyone_permissions": 139690626624,
     "verification_level": 1,
     "default_notifications": 1
@@ -2825,5 +2825,5 @@
       }
     ]
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "role_create_Invite Tracker"
 }
