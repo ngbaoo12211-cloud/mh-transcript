@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-29T03:41:57.478649+00:00",
+  "exported_at": "2026-11-29T04:27:03.593463+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -2083,50 +2083,6 @@
       "overwrites": []
     },
     {
-      "old_id": 1576442064617603276,
-      "kind": "voice",
-      "name": "Join to Create",
-      "position": 8,
-      "parent_old_id": 1576440601509888211,
-      "parent_name": "========= VOICE =========",
-      "bitrate": 64000,
-      "user_limit": 0,
-      "nsfw": false,
-      "overwrites": [
-        {
-          "kind": "member",
-          "target_id": 472911936951156740,
-          "allow": 18107409,
-          "deny": 0
-        }
-      ]
-    },
-    {
-      "old_id": 1576443055098044506,
-      "kind": "voice",
-      "name": "Kiếm Tiền Nuôi Gái !'s Channel",
-      "position": 9,
-      "parent_old_id": 1576440601509888211,
-      "parent_name": "========= VOICE =========",
-      "bitrate": 64000,
-      "user_limit": 0,
-      "nsfw": false,
-      "overwrites": [
-        {
-          "kind": "member",
-          "target_id": 472911936951156740,
-          "allow": 18107408,
-          "deny": 0
-        },
-        {
-          "kind": "member",
-          "target_id": 1037272270734901298,
-          "allow": 1049600,
-          "deny": 0
-        }
-      ]
-    },
-    {
       "old_id": 1576441494577877022,
       "kind": "text",
       "name": "🎥・stream",
@@ -2971,5 +2927,5 @@
       }
     ]
   },
-  "backup_reason": "channel_update_========= VOICE ========="
+  "backup_reason": "owner_channel_delete"
 }
