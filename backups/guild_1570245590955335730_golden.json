@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-29T02:12:29.694698+00:00",
+  "exported_at": "2026-11-29T02:25:17.920969+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 2B KINGMC",
@@ -2806,5 +2806,5 @@
       }
     ]
   },
-  "backup_reason": "channel_update_=== STAFF CONTROL ==="
+  "backup_reason": "role_create_Vibestore Boost 6"
 }
