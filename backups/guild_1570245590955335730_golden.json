@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-29T11:50:30.207308+00:00",
+  "exported_at": "2026-11-29T11:54:01.116405+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -2411,7 +2411,7 @@
     {
       "old_id": 1576257867353165954,
       "kind": "text",
-      "name": "💰・doanh-thu｜995k",
+      "name": "💰・doanh-thu｜1295k",
       "position": 28,
       "parent_old_id": 1576233712851488858,
       "parent_name": "=== STAFF CONTROL ===",
@@ -2872,6 +2872,18 @@
         "confirmed_at": "2026-11-29T11:06:09.386927+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-11-29T11:06:14.661045+00:00"
+      },
+      "MH43": {
+        "order_code": "MH43",
+        "san_pham": "444m",
+        "amount": 16000,
+        "memo": "444m B7JSQA",
+        "code6": "B7JSQA",
+        "customer_id": 1113238171640139918,
+        "created_by": 1037272270734901298,
+        "channel_id": 1576566003633094806,
+        "status": "Chờ thanh toán",
+        "created_at": "2026-11-29T11:50:56.230386+00:00"
       }
     },
     "legit_records": [
@@ -3217,5 +3229,5 @@
       }
     ]
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "channel_update_💰・doanh-thu｜1295k"
 }
