@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-29T03:35:31.049894+00:00",
+  "exported_at": "2026-11-29T03:37:04.034317+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -2070,6 +2070,54 @@
       "overwrites": []
     },
     {
+      "old_id": 1576441811319128274,
+      "kind": "voice",
+      "name": "Ấn để tạo voice",
+      "position": 6,
+      "parent_old_id": 1576440601509888211,
+      "parent_name": "========= VOICE =========",
+      "bitrate": 64000,
+      "user_limit": 0,
+      "nsfw": false,
+      "overwrites": []
+    },
+    {
+      "old_id": 1576441826905161818,
+      "kind": "voice",
+      "name": "🎵・music",
+      "position": 7,
+      "parent_old_id": 1576440601509888211,
+      "parent_name": "========= VOICE =========",
+      "bitrate": 64000,
+      "user_limit": 0,
+      "nsfw": false,
+      "overwrites": []
+    },
+    {
+      "old_id": 1576441494577877022,
+      "kind": "text",
+      "name": "🎥・stream",
+      "position": 26,
+      "parent_old_id": 1576440601509888211,
+      "parent_name": "========= VOICE =========",
+      "topic": "",
+      "nsfw": false,
+      "slowmode_delay": 0,
+      "overwrites": []
+    },
+    {
+      "old_id": 1576441621103247361,
+      "kind": "text",
+      "name": "🎵・music",
+      "position": 27,
+      "parent_old_id": 1576440601509888211,
+      "parent_name": "========= VOICE =========",
+      "topic": "",
+      "nsfw": false,
+      "slowmode_delay": 0,
+      "overwrites": []
+    },
+    {
       "old_id": 1576233772347691139,
       "kind": "text",
       "name": "staff-chat",
@@ -2902,5 +2950,5 @@
       }
     ]
   },
-  "backup_reason": "owner_channel_delete"
+  "backup_reason": "channel_update_========= VOICE ========="
 }
