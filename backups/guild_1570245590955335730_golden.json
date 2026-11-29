@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-29T12:51:23.202997+00:00",
+  "exported_at": "2026-11-29T13:41:27.183239+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -949,7 +949,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 44",
+      "name": "⭐・Số Legit: 45",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1625,7 +1625,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・44-legit｜vouch-legit",
+      "name": "⭐・45-legit｜vouch-legit",
       "position": 12,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -1658,17 +1658,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         }
@@ -2465,7 +2465,7 @@
   ],
   "store_data": {
     "order_count": 45,
-    "legit_count": 44,
+    "legit_count": 45,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -3092,7 +3092,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1576581325865881703,
+        "message_id": 1576593926213599353,
         "enabled": true
       }
     },
@@ -3146,7 +3146,7 @@
       "1570245590955335730": {
         "customers": 22,
         "vip": 6,
-        "legits": 44,
+        "legits": 45,
         "orders": 45
       },
       "1575012299914350652": {
