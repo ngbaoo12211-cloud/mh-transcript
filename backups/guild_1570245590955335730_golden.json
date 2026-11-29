@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-29T10:38:20.203289+00:00",
+  "exported_at": "2026-11-29T11:02:46.695497+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -316,7 +316,8 @@
         1391097474504065154,
         1575610615102439472,
         1575610788897366026,
-        1201108178935480404
+        1201108178935480404,
+        1388468024276684994
       ]
     },
     {
@@ -861,7 +862,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 243",
+      "name": "📊・Members: 244",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -2853,15 +2854,15 @@
       },
       "MH41": {
         "order_code": "MH41",
-        "san_pham": "1ely+5.75b",
+        "san_pham": "2ely+4b",
         "amount": 300000,
-        "memo": "1ely 5 75b NAW2VS",
-        "code6": "NAW2VS",
+        "memo": "2ely 4b X592RU",
+        "code6": "X592RU",
         "customer_id": 1444147710935564441,
-        "created_by": 1037272270734901298,
+        "created_by": 1533526390614528025,
         "channel_id": 1576546254782070935,
         "status": "Chờ thanh toán",
-        "created_at": "2026-11-29T10:34:56.750659+00:00"
+        "created_at": "2026-11-29T10:42:23.126621+00:00"
       }
     },
     "legit_records": [
@@ -3180,5 +3181,5 @@
       }
     ]
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "channel_update_📊・Members: 244"
 }
