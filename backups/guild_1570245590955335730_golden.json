@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-11-30T11:04:23.570044+00:00",
+  "exported_at": "2026-11-30T12:11:12.872651+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -16,7 +16,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 0,
-      "position": 17,
+      "position": 19,
       "member_ids": []
     },
     {
@@ -26,7 +26,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 0,
-      "position": 18,
+      "position": 20,
       "member_ids": []
     },
     {
@@ -36,7 +36,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 0,
-      "position": 19,
+      "position": 21,
       "member_ids": [
         1418913698134622322,
         1513494095559921775,
@@ -52,7 +52,7 @@
       "hoist": false,
       "mentionable": true,
       "permissions": 0,
-      "position": 20,
+      "position": 22,
       "member_ids": []
     },
     {
@@ -62,7 +62,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 0,
-      "position": 21,
+      "position": 23,
       "member_ids": []
     },
     {
@@ -72,7 +72,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
-      "position": 22,
+      "position": 24,
       "member_ids": [
         1122083584665194549,
         1276825215284019230,
@@ -338,7 +338,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 0,
-      "position": 23,
+      "position": 25,
       "member_ids": []
     },
     {
@@ -348,7 +348,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
-      "position": 24,
+      "position": 26,
       "member_ids": [
         1575610615102439472,
         1575610788897366026
@@ -361,7 +361,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 0,
-      "position": 25,
+      "position": 27,
       "member_ids": [
         1392230296442634303,
         1145261278722527264,
@@ -378,7 +378,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
-      "position": 26,
+      "position": 28,
       "member_ids": [
         1411293541480792126,
         1037272270734901298,
@@ -414,7 +414,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
-      "position": 27,
+      "position": 29,
       "member_ids": [
         1037272270734901298,
         1513870645379989602,
@@ -431,7 +431,7 @@
       "hoist": true,
       "mentionable": true,
       "permissions": 139711606336,
-      "position": 28,
+      "position": 30,
       "member_ids": [
         1037272270734901298
       ]
@@ -443,7 +443,7 @@
       "hoist": true,
       "mentionable": true,
       "permissions": 1239223234242,
-      "position": 29,
+      "position": 31,
       "member_ids": []
     },
     {
@@ -453,7 +453,7 @@
       "hoist": true,
       "mentionable": true,
       "permissions": 1239223234246,
-      "position": 30,
+      "position": 32,
       "member_ids": [
         1037272270734901298
       ]
@@ -465,7 +465,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 8864258447638527,
-      "position": 31,
+      "position": 33,
       "member_ids": []
     },
     {
@@ -475,9 +475,9 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 8,
-      "position": 33,
+      "position": 35,
       "member_ids": [
-        1533526390614528025
+        898004558922530827
       ]
     },
     {
@@ -487,7 +487,7 @@
       "hoist": true,
       "mentionable": true,
       "permissions": 8,
-      "position": 34,
+      "position": 36,
       "member_ids": [
         1037272270734901298
       ]
@@ -2477,1133 +2477,6 @@
       ]
     }
   ],
-  "store_data": {
-    "order_count": 55,
-    "legit_count": 55,
-    "order_details": {
-      "MH1": {
-        "order_code": "MH1",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 489839668423032842,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH2": {
-        "order_code": "MH2",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1037272270734901298,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH3": {
-        "order_code": "MH3",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1170346491152433226,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH4": {
-        "order_code": "MH4",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1268969567171121185,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH5": {
-        "order_code": "MH5",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1310513221836210179,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH6": {
-        "order_code": "MH6",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1320938980648161311,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH7": {
-        "order_code": "MH7",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1381225164481630228,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH8": {
-        "order_code": "MH8",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1395339355429670962,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH9": {
-        "order_code": "MH9",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1411293541480792126,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH10": {
-        "order_code": "MH10",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1412305021713776721,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH11": {
-        "order_code": "MH11",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1492150916042981396,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH12": {
-        "order_code": "MH12",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1502088830084190238,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH13": {
-        "order_code": "MH13",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1513870645379989602,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH14": {
-        "order_code": "MH14",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1518248501836775563,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH15": {
-        "order_code": "MH15",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1527583531864293486,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH16": {
-        "order_code": "MH16",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1529898460172648600,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH17": {
-        "order_code": "MH17",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1557921269385531433,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH18": {
-        "order_code": "MH18",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1562351076345118730,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH19": {
-        "order_code": "MH19",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 489839668423032842,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH20": {
-        "order_code": "MH20",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1037272270734901298,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH21": {
-        "order_code": "MH21",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1170346491152433226,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH22": {
-        "order_code": "MH22",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1268969567171121185,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH23": {
-        "order_code": "MH23",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1310513221836210179,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH24": {
-        "order_code": "MH24",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1320938980648161311,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH25": {
-        "order_code": "MH25",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1381225164481630228,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH26": {
-        "order_code": "MH26",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1395339355429670962,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH27": {
-        "order_code": "MH27",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1411293541480792126,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH28": {
-        "order_code": "MH28",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1412305021713776721,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH29": {
-        "order_code": "MH29",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1492150916042981396,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH30": {
-        "order_code": "MH30",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1502088830084190238,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH31": {
-        "order_code": "MH31",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1513870645379989602,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH32": {
-        "order_code": "MH32",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1518248501836775563,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH33": {
-        "order_code": "MH33",
-        "san_pham": "Đơn hàng lưu trữ trước sự cố (Verified Pre-Nuke)",
-        "amount": 0,
-        "customer_id": 1527583531864293486,
-        "status": "Hoàn thành",
-        "restored_prenuke": true
-      },
-      "MH34": {
-        "order_code": "MH34",
-        "san_pham": "ngu",
-        "amount": 36000000000,
-        "memo": "ngu 4JG36X",
-        "code6": "4JG36X",
-        "customer_id": 1533526390614528025,
-        "created_by": 1533526390614528025,
-        "channel_id": 1576256550836637879,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-28T15:21:18.694851+00:00",
-        "confirmed_by": 1533526390614528025,
-        "confirmed_at": "2026-11-28T15:21:28.502323+00:00",
-        "done_by": 1533526390614528025,
-        "done_at": "2026-11-28T15:21:35.546898+00:00"
-      },
-      "MH35": {
-        "order_code": "MH35",
-        "san_pham": "6.25b",
-        "amount": 220000,
-        "memo": "6 25b GDJRH5",
-        "code6": "GDJRH5",
-        "customer_id": 1549059704960065594,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576270698790264973,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-28T16:17:25.197135+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-28T16:17:30.441742+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-28T16:17:40.295584+00:00"
-      },
-      "MH36": {
-        "order_code": "MH36",
-        "san_pham": "1,45b",
-        "amount": 70000,
-        "memo": "1 45b LNAQ4L",
-        "code6": "LNAQ4L",
-        "customer_id": 1444147710935564441,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576434569563996230,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-29T03:15:11.939606+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-29T03:15:23.384613+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-29T03:15:41.579360+00:00"
-      },
-      "MH37": {
-        "order_code": "MH37",
-        "san_pham": "thu 3 ely",
-        "amount": 135000,
-        "memo": "thu 3 ely YBEKV3",
-        "code6": "YBEKV3",
-        "customer_id": 489839668423032842,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576472081820811275,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-29T05:44:23.522811+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-29T05:44:27.492288+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-29T05:44:32.358109+00:00"
-      },
-      "MH38": {
-        "order_code": "MH38",
-        "san_pham": "15B",
-        "amount": 450000,
-        "memo": "15B HCBBNL",
-        "code6": "HCBBNL",
-        "customer_id": 1170346491152433226,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576493975810867250,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-29T07:53:50.077078+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-29T07:53:59.594521+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-29T07:54:04.527422+00:00"
-      },
-      "MH39": {
-        "order_code": "MH39",
-        "san_pham": "285m",
-        "amount": 10000,
-        "memo": "285m ZRS5ZR",
-        "code6": "ZRS5ZR",
-        "customer_id": 1395339355429670962,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576493138002837536,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-29T08:08:35.193500+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-29T08:09:54.378685+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-29T08:10:13.251050+00:00"
-      },
-      "MH40": {
-        "order_code": "MH40",
-        "san_pham": "1ely+200m",
-        "amount": 90000,
-        "memo": "1ely 200m DR8Z6U",
-        "code6": "DR8Z6U",
-        "customer_id": 1487113831443595495,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576512580237660160,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-29T08:34:44.201671+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-29T08:34:50.785305+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-29T08:37:31.696275+00:00"
-      },
-      "MH41": {
-        "order_code": "MH41",
-        "san_pham": "400m",
-        "amount": 20000,
-        "memo": "400m XUC9GG",
-        "code6": "XUC9GG",
-        "customer_id": 1388468024276684994,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576554013317398821,
-        "status": "Đang xử lý",
-        "created_at": "2026-11-29T11:03:14.867154+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-29T11:05:04.695443+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-29T11:03:29.495855+00:00"
-      },
-      "MH42": {
-        "order_code": "MH42",
-        "san_pham": "2ely+4b",
-        "amount": 300000,
-        "memo": "2ely 4b CSPAU3",
-        "code6": "CSPAU3",
-        "customer_id": 1444147710935564441,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576546254782070935,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-29T11:06:03.201794+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-29T11:06:09.386927+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-29T11:06:14.661045+00:00"
-      },
-      "MH43": {
-        "order_code": "MH43",
-        "san_pham": "1b",
-        "amount": 35000,
-        "memo": "1b 946QKX",
-        "code6": "946QKX",
-        "customer_id": 1306497488454422549,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576568769864540161,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-29T12:04:59.380267+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-29T12:10:49.439910+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-29T12:10:42.296965+00:00"
-      },
-      "MH45": {
-        "order_code": "MH45",
-        "san_pham": "3b",
-        "amount": 105000,
-        "memo": "3b 58S4CU",
-        "code6": "58S4CU",
-        "customer_id": 1201108178935480404,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576579714909212772,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-29T12:46:47.533202+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-29T12:47:20.029364+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-29T12:47:58.954241+00:00"
-      },
-      "MH46": {
-        "order_code": "MH46",
-        "san_pham": "1b",
-        "amount": 30000,
-        "memo": "1b BK779G",
-        "code6": "BK779G",
-        "customer_id": 1170668993682620449,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576799926988447940,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-30T03:20:10.890255+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-30T03:20:13.866926+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-30T03:20:18.579759+00:00"
-      },
-      "MH47": {
-        "order_code": "MH47",
-        "san_pham": "320m",
-        "amount": 20000,
-        "memo": "320m RL27P8",
-        "code6": "RL27P8",
-        "customer_id": 1487113831443595495,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576820679234556026,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-30T05:01:18.520730+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-30T05:01:21.448520+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-30T05:01:28.101403+00:00"
-      },
-      "MH48": {
-        "order_code": "MH48",
-        "san_pham": "5ely",
-        "amount": 225000,
-        "memo": "5ely PQJM39",
-        "code6": "PQJM39",
-        "customer_id": 489839668423032842,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576853224831590490,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-30T07:00:33.118619+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-30T07:00:37.381219+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-30T07:00:42.508565+00:00"
-      },
-      "MH49": {
-        "order_code": "MH49",
-        "san_pham": "2.8b",
-        "amount": 100000,
-        "memo": "2 8b AVQDDD",
-        "code6": "AVQDDD",
-        "customer_id": 1549059704960065594,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576880453992841277,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-30T08:41:38.236355+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-30T08:42:08.252517+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-30T08:44:27.521078+00:00"
-      },
-      "MH50": {
-        "order_code": "MH50",
-        "san_pham": "1ely + 750m",
-        "amount": 100000,
-        "memo": "1ely 750m 6SHFQE",
-        "code6": "6SHFQE",
-        "customer_id": 1551921638788825198,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576852487430873209,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-30T09:05:33.193030+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-30T09:06:56.491933+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-30T09:09:11.592288+00:00"
-      },
-      "MH51": {
-        "order_code": "MH51",
-        "san_pham": "sectoy",
-        "amount": 1000000,
-        "memo": "sectoy NLM4Z4",
-        "code6": "NLM4Z4",
-        "customer_id": 1037272270734901298,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576889192481554473,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-30T09:14:52.864087+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-30T09:15:00.222042+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-30T09:15:07.791928+00:00"
-      },
-      "MH52": {
-        "order_code": "MH52",
-        "san_pham": "séc toy",
-        "amount": 10000000,
-        "memo": "sec toy MUPGB3",
-        "code6": "MUPGB3",
-        "customer_id": 1126505156415082506,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576889660477538315,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-30T09:16:46.007075+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-30T09:16:53.309405+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-30T09:16:56.874599+00:00"
-      },
-      "MH53": {
-        "order_code": "MH53",
-        "san_pham": "10b",
-        "amount": 100000,
-        "memo": "10b ZAVHMB",
-        "code6": "ZAVHMB",
-        "customer_id": 1037272270734901298,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576896779004416100,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-30T09:45:20.338378+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-30T09:45:24.191052+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-30T09:45:33.995755+00:00"
-      },
-      "MH54": {
-        "order_code": "MH54",
-        "san_pham": "10b",
-        "amount": 200000,
-        "memo": "10b 55GHSW",
-        "code6": "55GHSW",
-        "customer_id": 1037272270734901298,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576896779004416100,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-30T09:45:47.373814+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-30T09:46:05.476655+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-30T09:46:08.857489+00:00"
-      },
-      "MH55": {
-        "order_code": "MH55",
-        "san_pham": "4b",
-        "amount": 120000,
-        "memo": "4b LEANG7",
-        "code6": "LEANG7",
-        "customer_id": 1037272270734901298,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576896779004416100,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-30T09:46:31.817260+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-30T09:46:35.158482+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-30T09:46:40.409102+00:00"
-      }
-    },
-    "legit_records": [
-      {
-        "index": 1,
-        "customer_id": 489839668423032842,
-        "restored_prenuke": true
-      },
-      {
-        "index": 2,
-        "customer_id": 1037272270734901298,
-        "restored_prenuke": true
-      },
-      {
-        "index": 3,
-        "customer_id": 1170346491152433226,
-        "restored_prenuke": true
-      },
-      {
-        "index": 4,
-        "customer_id": 1268969567171121185,
-        "restored_prenuke": true
-      },
-      {
-        "index": 5,
-        "customer_id": 1310513221836210179,
-        "restored_prenuke": true
-      },
-      {
-        "index": 6,
-        "customer_id": 1320938980648161311,
-        "restored_prenuke": true
-      },
-      {
-        "index": 7,
-        "customer_id": 1381225164481630228,
-        "restored_prenuke": true
-      },
-      {
-        "index": 8,
-        "customer_id": 1395339355429670962,
-        "restored_prenuke": true
-      },
-      {
-        "index": 9,
-        "customer_id": 1411293541480792126,
-        "restored_prenuke": true
-      },
-      {
-        "index": 10,
-        "customer_id": 1412305021713776721,
-        "restored_prenuke": true
-      },
-      {
-        "index": 11,
-        "customer_id": 1492150916042981396,
-        "restored_prenuke": true
-      },
-      {
-        "index": 12,
-        "customer_id": 1502088830084190238,
-        "restored_prenuke": true
-      },
-      {
-        "index": 13,
-        "customer_id": 1513870645379989602,
-        "restored_prenuke": true
-      },
-      {
-        "index": 14,
-        "customer_id": 1518248501836775563,
-        "restored_prenuke": true
-      },
-      {
-        "index": 15,
-        "customer_id": 1527583531864293486,
-        "restored_prenuke": true
-      },
-      {
-        "index": 16,
-        "customer_id": 1529898460172648600,
-        "restored_prenuke": true
-      },
-      {
-        "index": 17,
-        "customer_id": 1557921269385531433,
-        "restored_prenuke": true
-      },
-      {
-        "index": 18,
-        "customer_id": 1562351076345118730,
-        "restored_prenuke": true
-      },
-      {
-        "index": 19,
-        "customer_id": 489839668423032842,
-        "restored_prenuke": true
-      },
-      {
-        "index": 20,
-        "customer_id": 1037272270734901298,
-        "restored_prenuke": true
-      },
-      {
-        "index": 21,
-        "customer_id": 1170346491152433226,
-        "restored_prenuke": true
-      },
-      {
-        "index": 22,
-        "customer_id": 1268969567171121185,
-        "restored_prenuke": true
-      },
-      {
-        "index": 23,
-        "customer_id": 1310513221836210179,
-        "restored_prenuke": true
-      },
-      {
-        "index": 24,
-        "customer_id": 1320938980648161311,
-        "restored_prenuke": true
-      },
-      {
-        "index": 25,
-        "customer_id": 1381225164481630228,
-        "restored_prenuke": true
-      },
-      {
-        "index": 26,
-        "customer_id": 1395339355429670962,
-        "restored_prenuke": true
-      },
-      {
-        "index": 27,
-        "customer_id": 1411293541480792126,
-        "restored_prenuke": true
-      },
-      {
-        "index": 28,
-        "customer_id": 1412305021713776721,
-        "restored_prenuke": true
-      },
-      {
-        "index": 29,
-        "customer_id": 1492150916042981396,
-        "restored_prenuke": true
-      },
-      {
-        "index": 32,
-        "customer_id": 1529898460172648600,
-        "content": "+1 legit <@1037272270734901298> 500m",
-        "created_at": "2026-11-28T16:42:44.779929+00:00"
-      },
-      {
-        "index": 33,
-        "customer_id": 1533526390614528025,
-        "content": "+1 legit <@1037272270734901298> elytra",
-        "created_at": "2026-11-28T23:34:41.526634+00:00"
-      }
-    ],
-    "giveaways": {},
-    "ticket_owners": {
-      "1576256550836637879": 1533526390614528025,
-      "1576270698790264973": 1549059704960065594,
-      "1576275396398293203": 1529898460172648600,
-      "1576285706844774413": 726630501804408865,
-      "1576434569563996230": 1444147710935564441,
-      "1576434580905533530": 1444147710935564441,
-      "1576472081820811275": 489839668423032842,
-      "1576493138002837536": 1395339355429670962,
-      "1576493599338668124": 1506269918105174120,
-      "1576493975810867250": 1170346491152433226,
-      "1576512580237660160": 1487113831443595495,
-      "1576535792342536232": 1201108178935480404,
-      "1576546254782070935": 1444147710935564441,
-      "1576547842430992464": 1471092520695107667,
-      "1576554013317398821": 1388468024276684994,
-      "1576566003633094806": 1113238171640139918,
-      "1576568769864540161": 1306497488454422549,
-      "1576573388200349706": 1384353301444821012,
-      "1576575571419332780": 1306497488454422549,
-      "1576579714909212772": 1201108178935480404,
-      "1576602456719237361": 1400117376808386770,
-      "1576605142256455783": 1383405656144351243,
-      "1576782118959325344": 898004558922530827,
-      "1576799926988447940": 1170668993682620449,
-      "1576820679234556026": 1487113831443595495,
-      "1576825752584978514": 1444147710935564441,
-      "1576852487430873209": 1551921638788825198,
-      "1576852561548415058": 1551921638788825198,
-      "1576852784941113395": 1306497488454422549,
-      "1576853224831590490": 489839668423032842,
-      "1576880453992841277": 1549059704960065594,
-      "1576889192481554473": 1037272270734901298,
-      "1576889660477538315": 1126505156415082506,
-      "1576896779004416100": 1037272270734901298,
-      "1576902551142666240": 1306497488454422549
-    },
-    "sticky_channels": {
-      "1576229419754725426": {
-        "message_id": 1576889807550939237,
-        "enabled": true
-      }
-    },
-    "customer_spend": {
-      "489839668423032842": 860000,
-      "1037272270734901298": 1920000,
-      "1170346491152433226": 550000,
-      "1268969567171121185": 100000,
-      "1310513221836210179": 100000,
-      "1320938980648161311": 100000,
-      "1381225164481630228": 100000,
-      "1395339355429670962": 110000,
-      "1411293541480792126": 100000,
-      "1412305021713776721": 100000,
-      "1492150916042981396": 100000,
-      "1502088830084190238": 100000,
-      "1513870645379989602": 500000,
-      "1518248501836775563": 100000,
-      "1527583531864293486": 100000,
-      "1529898460172648600": 100000,
-      "1557921269385531433": 100000,
-      "1562351076345118730": 500000,
-      "1533526390614528025": 36000000000,
-      "1549059704960065594": 320000,
-      "1444147710935564441": 370000,
-      "1487113831443595495": 110000,
-      "1388468024276684994": 20000,
-      "1306497488454422549": 70000,
-      "1201108178935480404": 105000,
-      "1170668993682620449": 30000,
-      "1551921638788825198": 100000,
-      "1126505156415082506": 10000000
-    },
-    "ticket_guild_total_counters": {
-      "1570245590955335730": 59
-    },
-    "welcome_stats_channels": {
-      "1570245590955335730": {
-        "members": 1576250164908400673,
-        "customers": 1576250168569761852,
-        "vip": 1576250171891654816,
-        "legits": 1576250175188508904,
-        "orders": 1576250178573439017
-      },
-      "1575012299914350652": {
-        "members": 1576417082080231454,
-        "customers": 1576417084471251005,
-        "vip": 1576417087327572209,
-        "legits": 1576417089999347933,
-        "orders": 1576417092381704273
-      }
-    },
-    "welcome_stats_high_water": {
-      "1570245590955335730": {
-        "customers": 25,
-        "vip": 6,
-        "legits": 55,
-        "orders": 55
-      },
-      "1575012299914350652": {
-        "customers": 20,
-        "vip": 6,
-        "legits": 33,
-        "orders": 35
-      }
-    },
-    "revenue_dashboard_msg_id": 1576897257700196423,
-    "revenue_total": 13365000,
-    "revenue_transactions": [
-      {
-        "tx_id": "MH35",
-        "amount": 220000,
-        "product": "6.25b",
-        "customer_id": 1549059704960065594,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 0,
-        "total_after": 220000,
-        "timestamp": 1795882663,
-        "vn_date": "2026-11-28"
-      },
-      {
-        "tx_id": "MH36",
-        "amount": 70000,
-        "product": "1,45b",
-        "customer_id": 1444147710935564441,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 220000,
-        "total_after": 290000,
-        "timestamp": 1795922145,
-        "vn_date": "2026-11-29"
-      },
-      {
-        "tx_id": "MH37",
-        "amount": 135000,
-        "product": "thu 3 ely",
-        "customer_id": 489839668423032842,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 290000,
-        "total_after": 425000,
-        "timestamp": 1795931074,
-        "vn_date": "2026-11-29"
-      },
-      {
-        "tx_id": "MH38",
-        "amount": 450000,
-        "product": "15B",
-        "customer_id": 1170346491152433226,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 425000,
-        "total_after": 875000,
-        "timestamp": 1795938846,
-        "vn_date": "2026-11-29"
-      },
-      {
-        "tx_id": "MH39",
-        "amount": 10000,
-        "product": "285m",
-        "customer_id": 1395339355429670962,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 875000,
-        "total_after": 885000,
-        "timestamp": 1795939815,
-        "vn_date": "2026-11-29"
-      },
-      {
-        "tx_id": "MH40",
-        "amount": 90000,
-        "product": "1ely+200m",
-        "customer_id": 1487113831443595495,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 885000,
-        "total_after": 975000,
-        "timestamp": 1795941453,
-        "vn_date": "2026-11-29"
-      },
-      {
-        "tx_id": "MH41",
-        "amount": 20000,
-        "product": "400m",
-        "customer_id": 1388468024276684994,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 975000,
-        "total_after": 995000,
-        "timestamp": 1795950211,
-        "vn_date": "2026-11-29"
-      },
-      {
-        "tx_id": "MH42",
-        "amount": 300000,
-        "product": "2ely+4b",
-        "customer_id": 1444147710935564441,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 995000,
-        "total_after": 1295000,
-        "timestamp": 1795950376,
-        "vn_date": "2026-11-29"
-      },
-      {
-        "tx_id": "MH43",
-        "amount": 35000,
-        "product": "1b",
-        "customer_id": 1306497488454422549,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 1295000,
-        "total_after": 1330000,
-        "timestamp": 1795954224,
-        "vn_date": "2026-11-29"
-      },
-      {
-        "tx_id": "MH43",
-        "amount": 35000,
-        "product": "1b",
-        "customer_id": 1306497488454422549,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 1330000,
-        "total_after": 1365000,
-        "timestamp": 1795954251,
-        "vn_date": "2026-11-29"
-      },
-      {
-        "tx_id": "MH45",
-        "amount": 105000,
-        "product": "3b",
-        "customer_id": 1201108178935480404,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 1365000,
-        "total_after": 1470000,
-        "timestamp": 1795956483,
-        "vn_date": "2026-11-29"
-      },
-      {
-        "tx_id": "MH46",
-        "amount": 30000,
-        "product": "1b",
-        "customer_id": 1170668993682620449,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 1470000,
-        "total_after": 1500000,
-        "timestamp": 1796008821,
-        "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH47",
-        "amount": 20000,
-        "product": "320m",
-        "customer_id": 1487113831443595495,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 1500000,
-        "total_after": 1520000,
-        "timestamp": 1796014891,
-        "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH48",
-        "amount": 225000,
-        "product": "5ely",
-        "customer_id": 489839668423032842,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 1520000,
-        "total_after": 1745000,
-        "timestamp": 1796022044,
-        "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH49",
-        "amount": 100000,
-        "product": "2.8b",
-        "customer_id": 1549059704960065594,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 1745000,
-        "total_after": 1845000,
-        "timestamp": 1796028270,
-        "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH50",
-        "amount": 100000,
-        "product": "1ely + 750m",
-        "customer_id": 1551921638788825198,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 1845000,
-        "total_after": 1945000,
-        "timestamp": 1796029754,
-        "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH51",
-        "amount": 1000000,
-        "product": "sectoy",
-        "customer_id": 1037272270734901298,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 1945000,
-        "total_after": 2945000,
-        "timestamp": 1796030110,
-        "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH52",
-        "amount": 10000000,
-        "product": "séc toy",
-        "customer_id": 1126505156415082506,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 2945000,
-        "total_after": 12945000,
-        "timestamp": 1796030219,
-        "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH53",
-        "amount": 100000,
-        "product": "10b",
-        "customer_id": 1037272270734901298,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 12945000,
-        "total_after": 13045000,
-        "timestamp": 1796031936,
-        "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH54",
-        "amount": 200000,
-        "product": "10b",
-        "customer_id": 1037272270734901298,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 13045000,
-        "total_after": 13245000,
-        "timestamp": 1796031974,
-        "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH55",
-        "amount": 120000,
-        "product": "4b",
-        "customer_id": 1037272270734901298,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 13245000,
-        "total_after": 13365000,
-        "timestamp": 1796032002,
-        "vn_date": "2026-11-30"
-      }
-    ]
-  },
-  "backup_reason": "channel_update_💰・doanh-thu｜1tr9"
+  "store_data": {},
+  "backup_reason": "role_update"
 }
