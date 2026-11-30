@@ -3348,8 +3348,8 @@
         "orders": 35
       }
     },
-    "revenue_dashboard_msg_id": 1576897257700196423,
-    "revenue_total": 13365000,
+    "revenue_dashboard_msg_id": 1576916783179243595,
+    "revenue_total": 1945000,
     "revenue_transactions": [
       {
         "tx_id": "MH35",
@@ -3542,68 +3542,9 @@
         "total_after": 1945000,
         "timestamp": 1796029754,
         "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH51",
-        "amount": 1000000,
-        "product": "sectoy",
-        "customer_id": 1037272270734901298,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 1945000,
-        "total_after": 2945000,
-        "timestamp": 1796030110,
-        "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH52",
-        "amount": 10000000,
-        "product": "séc toy",
-        "customer_id": 1126505156415082506,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 2945000,
-        "total_after": 12945000,
-        "timestamp": 1796030219,
-        "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH53",
-        "amount": 100000,
-        "product": "10b",
-        "customer_id": 1037272270734901298,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 12945000,
-        "total_after": 13045000,
-        "timestamp": 1796031936,
-        "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH54",
-        "amount": 200000,
-        "product": "10b",
-        "customer_id": 1037272270734901298,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 13045000,
-        "total_after": 13245000,
-        "timestamp": 1796031974,
-        "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH55",
-        "amount": 120000,
-        "product": "4b",
-        "customer_id": 1037272270734901298,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 13245000,
-        "total_after": 13365000,
-        "timestamp": 1796032002,
-        "vn_date": "2026-11-30"
       }
-    ]
+    ],
+    "purged_test_txs_mh51_55": true
   },
   "backup_reason": "channel_update_========== TICKET/LEGIT =========="
 }
