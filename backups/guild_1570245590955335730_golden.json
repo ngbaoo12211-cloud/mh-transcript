@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-01T10:02:28.684369+00:00",
+  "exported_at": "2026-12-01T10:11:43.383687+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -349,7 +349,8 @@
         930447471421829221,
         1525161513319530617,
         1400282219804889189,
-        1485138952498315369
+        1485138952498315369,
+        1402986658177093692
       ]
     },
     {
@@ -920,7 +921,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 264",
+      "name": "📊・Members: 265",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -3209,6 +3210,18 @@
         "confirmed_at": "2026-12-01T07:34:12.681079+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-01T07:35:14.953739+00:00"
+      },
+      "MH65": {
+        "order_code": "MH65",
+        "san_pham": "2elytra",
+        "amount": 130000,
+        "memo": "2elytra GNVF5F",
+        "code6": "GNVF5F",
+        "customer_id": 726630501804408865,
+        "created_by": 1037272270734901298,
+        "channel_id": 1577263594007961670,
+        "status": "Chờ thanh toán",
+        "created_at": "2026-12-01T10:04:23.211861+00:00"
       }
     },
     "legit_records": [
@@ -3757,5 +3770,5 @@
     ],
     "purged_test_txs_mh51_55": true
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "channel_update_📊・Members: 265"
 }
