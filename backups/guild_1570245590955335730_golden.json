@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-01T07:59:21.268733+00:00",
+  "exported_at": "2026-12-01T09:00:20.186879+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -710,7 +710,7 @@
     },
     {
       "old_id": 1577181470290608188,
-      "name": "============ AUTOQUESTS =============",
+      "name": "========= AUTOQUESTS ==========",
       "position": 4,
       "nsfw": false,
       "overwrites": [
@@ -1855,7 +1855,7 @@
       "name": "🔮・auto-quest",
       "position": 18,
       "parent_old_id": 1577181470290608188,
-      "parent_name": "============ AUTOQUESTS =============",
+      "parent_name": "========= AUTOQUESTS ==========",
       "topic": "",
       "nsfw": false,
       "slowmode_delay": 0,
@@ -1875,7 +1875,7 @@
       "name": "📜・hd-lấy-token",
       "position": 30,
       "parent_old_id": 1577181470290608188,
-      "parent_name": "============ AUTOQUESTS =============",
+      "parent_name": "========= AUTOQUESTS ==========",
       "topic": "",
       "nsfw": false,
       "slowmode_delay": 0,
@@ -3756,5 +3756,5 @@
     ],
     "purged_test_txs_mh51_55": true
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "channel_update_========= AUTOQUESTS =========="
 }
