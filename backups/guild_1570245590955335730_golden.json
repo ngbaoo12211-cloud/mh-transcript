@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-01T04:08:47.676646+00:00",
+  "exported_at": "2026-12-01T04:13:37.642825+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -29,9 +29,7 @@
       "mentionable": false,
       "permissions": 0,
       "position": 20,
-      "member_ids": [
-        898004558922530827
-      ]
+      "member_ids": []
     },
     {
       "old_id": 1570245590955335732,
@@ -653,6 +651,22 @@
         },
         {
           "kind": "role",
+          "target_id": 1572569431098392642,
+          "role_name": "💼 ┊ Seller • Staff",
+          "managed": false,
+          "allow": 2147601408,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
+          "allow": 388160,
+          "deny": 0
+        },
+        {
+          "kind": "role",
           "target_id": 1572569429483593729,
           "role_name": "👑 ┊ Owner",
           "managed": false,
@@ -681,22 +695,6 @@
           "role_name": "🔨 ┊ Mods",
           "managed": false,
           "allow": 2147601408,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431098392642,
-          "role_name": "💼 ┊ Seller • Staff",
-          "managed": false,
-          "allow": 2147601408,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
-          "allow": 388160,
           "deny": 0
         }
       ]
@@ -3320,7 +3318,8 @@
       "1576896779004416100": 1037272270734901298,
       "1576902551142666240": 1306497488454422549,
       "1576974802122571836": 898004558922530827,
-      "1576975272560042065": 898004558922530827
+      "1576975272560042065": 898004558922530827,
+      "1577175800212357210": 1297057099569823769
     },
     "sticky_channels": {
       "1576229419754725426": {
@@ -3360,7 +3359,7 @@
       "898004558922530827": 10000
     },
     "ticket_guild_total_counters": {
-      "1570245590955335730": 65
+      "1570245590955335730": 66
     },
     "welcome_stats_channels": {
       "1570245590955335730": {
@@ -3604,5 +3603,5 @@
     "purged_test_txs_mh51_55": true,
     "purged_test_txs_mh51_55_v2": true
   },
-  "backup_reason": "role_create_MH-KingStore quests"
+  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
 }
