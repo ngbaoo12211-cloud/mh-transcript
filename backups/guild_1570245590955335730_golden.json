@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-01T04:21:07.673059+00:00",
+  "exported_at": "2026-12-01T04:25:00.790299+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -190,6 +190,7 @@
         1546385310353588306,
         1311663900747370579,
         1522158706018750646,
+        1338070611951489085,
         1550458314050240593,
         1510683742262394900,
         1084114237271588966,
@@ -342,8 +343,7 @@
         1444147710935564441,
         1305463435995254794,
         1163221257416871936,
-        1417637684872085618,
-        1338070611951489085
+        1417637684872085618
       ]
     },
     {
@@ -550,30 +550,6 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569429483593729,
-          "role_name": "👑 ┊ Owner",
-          "managed": false,
-          "allow": 519232,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
-          "allow": 519232,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431098392642,
-          "role_name": "💼 ┊ Seller • Staff",
-          "managed": false,
-          "allow": 388160,
-          "deny": 0
-        },
-        {
-          "kind": "role",
           "target_id": 1576241318118690879,
           "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
@@ -587,6 +563,30 @@
           "managed": false,
           "allow": 0,
           "deny": 377959221312
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431098392642,
+          "role_name": "💼 ┊ Seller • Staff",
+          "managed": false,
+          "allow": 388160,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
+          "allow": 519232,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569429483593729,
+          "role_name": "👑 ┊ Owner",
+          "managed": false,
+          "allow": 519232,
+          "deny": 0
         }
       ]
     },
@@ -605,8 +605,16 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569429483593729,
-          "role_name": "👑 ┊ Owner",
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
+          "allow": 388160,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431098392642,
+          "role_name": "💼 ┊ Seller • Staff",
           "managed": false,
           "allow": 388160,
           "deny": 0
@@ -621,17 +629,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431098392642,
-          "role_name": "💼 ┊ Seller • Staff",
+          "target_id": 1572569429483593729,
+          "role_name": "👑 ┊ Owner",
           "managed": false,
-          "allow": 388160,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
           "allow": 388160,
           "deny": 0
         }
@@ -731,17 +731,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         }
@@ -762,30 +762,6 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569429483593729,
-          "role_name": "👑 ┊ Owner",
-          "managed": false,
-          "allow": 519232,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
-          "allow": 519232,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431098392642,
-          "role_name": "💼 ┊ Seller • Staff",
-          "managed": false,
-          "allow": 388160,
-          "deny": 0
-        },
-        {
-          "kind": "role",
           "target_id": 1576241318118690879,
           "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
@@ -799,6 +775,30 @@
           "managed": false,
           "allow": 0,
           "deny": 377959221312
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431098392642,
+          "role_name": "💼 ┊ Seller • Staff",
+          "managed": false,
+          "allow": 388160,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
+          "allow": 519232,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569429483593729,
+          "role_name": "👑 ┊ Owner",
+          "managed": false,
+          "allow": 519232,
+          "deny": 0
         }
       ]
     },
@@ -981,7 +981,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 58",
+      "name": "⭐・Số Legit: 59",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1054,19 +1054,19 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569429483593729,
-          "role_name": "👑 ┊ Owner",
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
           "managed": false,
           "allow": 519232,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
+          "target_id": 1572569433237364829,
+          "role_name": "🔇 ┊ Muted",
           "managed": false,
-          "allow": 519232,
-          "deny": 0
+          "allow": 0,
+          "deny": 377959221312
         },
         {
           "kind": "role",
@@ -1086,11 +1086,11 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569433237364829,
-          "role_name": "🔇 ┊ Muted",
+          "target_id": 1572569429483593729,
+          "role_name": "👑 ┊ Owner",
           "managed": false,
-          "allow": 0,
-          "deny": 377959221312
+          "allow": 519232,
+          "deny": 0
         }
       ]
     },
@@ -1114,9 +1114,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 519232,
           "deny": 0
         },
@@ -1138,9 +1138,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 519232,
           "deny": 0
         },
@@ -1234,30 +1234,6 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569429483593729,
-          "role_name": "👑 ┊ Owner",
-          "managed": false,
-          "allow": 519232,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
-          "allow": 519232,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431098392642,
-          "role_name": "💼 ┊ Seller • Staff",
-          "managed": false,
-          "allow": 388160,
-          "deny": 0
-        },
-        {
-          "kind": "role",
           "target_id": 1576241318118690879,
           "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
@@ -1271,6 +1247,30 @@
           "managed": false,
           "allow": 0,
           "deny": 377959221312
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431098392642,
+          "role_name": "💼 ┊ Seller • Staff",
+          "managed": false,
+          "allow": 388160,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
+          "allow": 519232,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569429483593729,
+          "role_name": "👑 ┊ Owner",
+          "managed": false,
+          "allow": 519232,
+          "deny": 0
         }
       ]
     },
@@ -1294,9 +1294,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 519232,
           "deny": 0
         },
@@ -1318,9 +1318,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 519232,
           "deny": 0
         },
@@ -1657,7 +1657,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・58-legit｜vouch-legit",
+      "name": "⭐・59-legit｜vouch-legit",
       "position": 12,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -1690,17 +1690,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         }
@@ -1914,17 +1914,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         }
@@ -2002,9 +2002,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 519232,
           "deny": 0
         },
@@ -2026,9 +2026,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 519232,
           "deny": 0
         },
@@ -2182,9 +2182,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
@@ -2198,9 +2198,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         },
@@ -2497,7 +2497,7 @@
   ],
   "store_data": {
     "order_count": 60,
-    "legit_count": 58,
+    "legit_count": 59,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -3098,38 +3098,6 @@
         "confirmed_at": "2026-11-30T09:46:35.158482+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-11-30T09:46:40.409102+00:00"
-      },
-      "MH59": {
-        "order_code": "MH59",
-        "san_pham": "200m",
-        "amount": 10000,
-        "memo": "200m Q723KU",
-        "code6": "Q723KU",
-        "customer_id": 898004558922530827,
-        "created_by": 1037272270734901298,
-        "channel_id": 1576975272560042065,
-        "status": "Hoàn thành",
-        "created_at": "2026-11-30T14:57:31.614314+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-11-30T14:57:48.860923+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-11-30T14:57:55.420447+00:00"
-      },
-      "MH60": {
-        "order_code": "MH60",
-        "san_pham": "200m donut",
-        "amount": 160000,
-        "memo": "200m donut SL43JQ",
-        "code6": "SL43JQ",
-        "customer_id": 1297057099569823769,
-        "created_by": 1037272270734901298,
-        "channel_id": 1577175800212357210,
-        "status": "Hoàn thành",
-        "created_at": "2026-12-01T04:20:49.313273+00:00",
-        "confirmed_by": 1037272270734901298,
-        "confirmed_at": "2026-12-01T04:20:55.803837+00:00",
-        "done_by": 1037272270734901298,
-        "done_at": "2026-12-01T04:20:59.967241+00:00"
       }
     },
     "legit_records": [
@@ -3289,12 +3257,6 @@
         "customer_id": 1533526390614528025,
         "content": "+1 legit <@1037272270734901298> elytra",
         "created_at": "2026-11-28T23:34:41.526634+00:00"
-      },
-      {
-        "index": 58,
-        "customer_id": 898004558922530827,
-        "content": "+1 legit 200m (#MH59)",
-        "created_at": "2026-11-30T14:58:15.309254+00:00"
       }
     ],
     "giveaways": {},
@@ -3333,14 +3295,11 @@
       "1576889192481554473": 1037272270734901298,
       "1576889660477538315": 1126505156415082506,
       "1576896779004416100": 1037272270734901298,
-      "1576902551142666240": 1306497488454422549,
-      "1576974802122571836": 898004558922530827,
-      "1576975272560042065": 898004558922530827,
-      "1577175800212357210": 1297057099569823769
+      "1576902551142666240": 1306497488454422549
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1576975658754769007,
+        "message_id": 1576889807550939237,
         "enabled": true
       }
     },
@@ -3372,12 +3331,10 @@
       "1201108178935480404": 105000,
       "1170668993682620449": 30000,
       "1551921638788825198": 100000,
-      "1126505156415082506": 10000000,
-      "898004558922530827": 10000,
-      "1297057099569823769": 160000
+      "1126505156415082506": 10000000
     },
     "ticket_guild_total_counters": {
-      "1570245590955335730": 66
+      "1570245590955335730": 59
     },
     "welcome_stats_channels": {
       "1570245590955335730": {
@@ -3399,7 +3356,7 @@
       "1570245590955335730": {
         "customers": 27,
         "vip": 6,
-        "legits": 58,
+        "legits": 59,
         "orders": 60
       },
       "1575012299914350652": {
@@ -3409,8 +3366,8 @@
         "orders": 35
       }
     },
-    "revenue_dashboard_msg_id": 1577177688232300597,
-    "revenue_total": 2115000,
+    "revenue_dashboard_msg_id": 1576916783179243595,
+    "revenue_total": 1945000,
     "revenue_transactions": [
       {
         "tx_id": "MH35",
@@ -3603,36 +3560,9 @@
         "total_after": 1945000,
         "timestamp": 1796029754,
         "vn_date": "2026-11-30"
-      },
-      {
-        "tx_id": "MH59",
-        "amount": 10000,
-        "product": "200m",
-        "customer_id": 898004558922530827,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 1945000,
-        "total_after": 1955000,
-        "timestamp": 1796050678,
-        "vn_date": "2026-11-30",
-        "receipt_msg_id": 1576975588852371547
-      },
-      {
-        "tx_id": "MH60",
-        "amount": 160000,
-        "product": "200m donut",
-        "customer_id": 1297057099569823769,
-        "staff_id": 1037272270734901298,
-        "kind": "Đơn Hàng Hoàn Tất",
-        "prev_total": 1955000,
-        "total_after": 2115000,
-        "timestamp": 1796098862,
-        "vn_date": "2026-12-01",
-        "receipt_msg_id": 1577177686315630623
       }
     ],
-    "purged_test_txs_mh51_55": true,
-    "purged_test_txs_mh51_55_v2": true
+    "purged_test_txs_mh51_55": true
   },
-  "backup_reason": "channel_update_=== STAFF CONTROL ==="
+  "backup_reason": "startup_snapshot"
 }
