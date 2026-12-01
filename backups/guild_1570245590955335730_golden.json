@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-01T14:26:27.651110+00:00",
+  "exported_at": "2026-12-01T14:28:03.054433+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -474,7 +474,7 @@
     {
       "old_id": 1572569431509311508,
       "name": "🔨 ┊ Mods",
-      "color": 16752410,
+      "color": 10382335,
       "hoist": true,
       "mentionable": true,
       "permissions": 1239223234242,
@@ -519,7 +519,7 @@
     {
       "old_id": 1572569429483593729,
       "name": "👑 ┊ Owner",
-      "color": 16735067,
+      "color": 16739179,
       "hoist": true,
       "mentionable": true,
       "permissions": 8,
