@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-01T13:18:43.235553+00:00",
+  "exported_at": "2026-12-01T13:20:32.966087+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -3445,12 +3445,21 @@
         "channel_id": 1576250182088265891,
         "message_id": 1577312976049012770,
         "created_ts": 1796131118,
-        "end_ts": 1804684718,
-        "ended": false,
-        "button_participants": [],
-        "participants": [],
-        "winners": [],
-        "banner_url": "https://cdn.discordapp.com/attachments/1576250182088265891/1577312976162263090/banner_giveaway.png?ex=6b101aae&is=6b0ec92e&hm=9ddd81524f3aea8bdef63966fb21e4ae466fd4d7e114071572f800d9d9fe8e2f&"
+        "end_ts": 1796131227,
+        "ended": true,
+        "button_participants": [
+          1364597442988998667,
+          1533526390614528025
+        ],
+        "participants": [
+          1364597442988998667,
+          1533526390614528025
+        ],
+        "winners": [
+          1364597442988998667
+        ],
+        "banner_url": "https://cdn.discordapp.com/attachments/1576250182088265891/1577312976162263090/banner_giveaway.png?ex=6b101aae&is=6b0ec92e&hm=9ddd81524f3aea8bdef63966fb21e4ae466fd4d7e114071572f800d9d9fe8e2f&",
+        "ended_at": 1796131227
       }
     },
     "ticket_owners": {
@@ -3831,5 +3840,5 @@
     ],
     "purged_test_txs_mh51_55": true
   },
-  "backup_reason": "giveaway_start_GWS-G2ZT"
+  "backup_reason": "giveaway_end_GWS-G2ZT"
 }
