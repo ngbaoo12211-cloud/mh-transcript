@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-01T04:25:00.790299+00:00",
+  "exported_at": "2026-12-01T04:33:12.487755+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -16,7 +16,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 70370891727873,
-      "position": 1,
+      "position": 2,
       "member_ids": [
         1355155272175325254
       ]
@@ -28,7 +28,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 0,
-      "position": 20,
+      "position": 21,
       "member_ids": []
     },
     {
@@ -38,7 +38,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 0,
-      "position": 21,
+      "position": 22,
       "member_ids": []
     },
     {
@@ -48,7 +48,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 0,
-      "position": 22,
+      "position": 23,
       "member_ids": [
         1418913698134622322,
         1513494095559921775,
@@ -64,7 +64,7 @@
       "hoist": false,
       "mentionable": true,
       "permissions": 0,
-      "position": 23,
+      "position": 24,
       "member_ids": []
     },
     {
@@ -74,7 +74,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 0,
-      "position": 24,
+      "position": 25,
       "member_ids": []
     },
     {
@@ -84,7 +84,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
-      "position": 25,
+      "position": 26,
       "member_ids": [
         1122083584665194549,
         1328276720083796028,
@@ -353,7 +353,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 0,
-      "position": 26,
+      "position": 27,
       "member_ids": []
     },
     {
@@ -363,7 +363,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
-      "position": 27,
+      "position": 28,
       "member_ids": [
         1575610615102439472,
         1575610788897366026
@@ -376,7 +376,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 0,
-      "position": 28,
+      "position": 29,
       "member_ids": [
         1400117376808386770,
         1392230296442634303,
@@ -393,7 +393,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
-      "position": 29,
+      "position": 30,
       "member_ids": [
         1551921638788825198,
         1411293541480792126,
@@ -431,7 +431,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
-      "position": 30,
+      "position": 31,
       "member_ids": [
         1037272270734901298,
         1513870645379989602,
@@ -448,7 +448,7 @@
       "hoist": true,
       "mentionable": true,
       "permissions": 139711606336,
-      "position": 31,
+      "position": 32,
       "member_ids": [
         1037272270734901298
       ]
@@ -460,7 +460,7 @@
       "hoist": true,
       "mentionable": true,
       "permissions": 1239223234242,
-      "position": 32,
+      "position": 33,
       "member_ids": []
     },
     {
@@ -470,7 +470,7 @@
       "hoist": true,
       "mentionable": true,
       "permissions": 1239223234246,
-      "position": 33,
+      "position": 34,
       "member_ids": [
         1037272270734901298
       ]
@@ -482,7 +482,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 8864258447638527,
-      "position": 34,
+      "position": 35,
       "member_ids": []
     },
     {
@@ -492,7 +492,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 8,
-      "position": 36,
+      "position": 37,
       "member_ids": [
         1533526390614528025,
         898004558922530827
@@ -505,7 +505,7 @@
       "hoist": true,
       "mentionable": true,
       "permissions": 8,
-      "position": 37,
+      "position": 38,
       "member_ids": [
         1037272270734901298
       ]
@@ -3564,5 +3564,5 @@
     ],
     "purged_test_txs_mh51_55": true
   },
-  "backup_reason": "startup_snapshot"
+  "backup_reason": "role_update"
 }
