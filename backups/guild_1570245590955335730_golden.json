@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-01T14:28:03.054433+00:00",
+  "exported_at": "2026-12-01T14:29:39.951001+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -81,7 +81,7 @@
     {
       "old_id": 1572569432906137620,
       "name": "⛏️ ┊ Member",
-      "color": 8886702,
+      "color": 11127295,
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
@@ -403,7 +403,7 @@
     {
       "old_id": 1572569432948220018,
       "name": "🛒 ┊ Khách Hàng",
-      "color": 11127295,
+      "color": 6291333,
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
@@ -445,7 +445,7 @@
     {
       "old_id": 1572569431236677712,
       "name": "🐉 ┊ VIP Buyer",
-      "color": 8547266,
+      "color": 15200363,
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
