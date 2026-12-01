@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-01T16:05:13.194093+00:00",
+  "exported_at": "2026-12-01T16:07:49.415228+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -925,8 +925,8 @@
           "kind": "everyone",
           "target_id": 1570245590955335730,
           "role_name": "@everyone",
-          "allow": 17600775980112,
-          "deny": 7882247193552896
+          "allow": 87969520290896,
+          "deny": 7882247193550848
         }
       ]
     },
@@ -3908,5 +3908,5 @@
     ],
     "purged_test_txs_mh51_55": true
   },
-  "backup_reason": "channel_update_📊・Members: 273"
+  "backup_reason": "channel_update_🍯・honeypot"
 }
