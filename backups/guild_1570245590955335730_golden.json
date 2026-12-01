@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-01T13:42:13.025924+00:00",
+  "exported_at": "2026-12-01T13:44:57.261035+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -9,16 +9,6 @@
     "default_notifications": 1
   },
   "roles": [
-    {
-      "old_id": 1577318893620559992,
-      "name": "vai trò mới",
-      "color": 0,
-      "hoist": false,
-      "mentionable": false,
-      "permissions": 0,
-      "position": 1,
-      "member_ids": []
-    },
     {
       "old_id": 1576945118882308197,
       "name": "xinhgai",
@@ -937,7 +927,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 270",
+      "name": "📊・Members: 269",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -3850,5 +3840,5 @@
     ],
     "purged_test_txs_mh51_55": true
   },
-  "backup_reason": "role_create_vai trò mới"
+  "backup_reason": "channel_update_📊・Members: 269"
 }
