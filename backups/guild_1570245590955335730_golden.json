@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-02T09:12:30.879051+00:00",
+  "exported_at": "2026-12-02T09:59:17.964156+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1051,7 +1051,7 @@
     {
       "old_id": 1576250178573439017,
       "kind": "voice",
-      "name": "📦・Số Đơn: 74",
+      "name": "📦・Số Đơn: 75",
       "position": 4,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1751,7 +1751,7 @@
     {
       "old_id": 1576228759101776135,
       "kind": "text",
-      "name": "📦・order｜74-đơn",
+      "name": "📦・order｜75-đơn",
       "position": 13,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -1768,9 +1768,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         },
@@ -1784,9 +1784,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
@@ -2527,7 +2527,7 @@
     {
       "old_id": 1576257867353165954,
       "kind": "text",
-      "name": "💰・doanh-thu｜4tr3",
+      "name": "💰・doanh-thu｜5tr",
       "position": 32,
       "parent_old_id": 1576233712851488858,
       "parent_name": "=== STAFF CONTROL ===",
@@ -2578,7 +2578,7 @@
     }
   ],
   "store_data": {
-    "order_count": 74,
+    "order_count": 75,
     "legit_count": 72,
     "order_details": {
       "MH1": {
@@ -3193,7 +3193,9 @@
         "status": "Hoàn thành",
         "created_at": "2026-12-02T03:59:12.805951+00:00",
         "done_by": 1037272270734901298,
-        "done_at": "2026-12-02T04:03:09.279065+00:00"
+        "done_at": "2026-12-02T09:59:09.384188+00:00",
+        "confirmed_by": 1037272270734901298,
+        "confirmed_at": "2026-12-02T09:50:00.317417+00:00"
       },
       "MH70": {
         "order_code": "MH70",
@@ -3540,7 +3542,7 @@
       "1562351076345118730": 500000,
       "1533526390614528025": 36000000000,
       "1549059704960065594": 320000,
-      "1444147710935564441": 1030000,
+      "1444147710935564441": 1690000,
       "1487113831443595495": 110000,
       "1388468024276684994": 20000,
       "1306497488454422549": 70000,
@@ -3574,7 +3576,7 @@
         "customers": 33,
         "vip": 7,
         "legits": 72,
-        "orders": 74
+        "orders": 75
       },
       "1575012299914350652": {
         "customers": 20,
@@ -3583,8 +3585,8 @@
         "orders": 35
       }
     },
-    "revenue_dashboard_msg_id": 1577588192226451638,
-    "revenue_total": 4365000,
+    "revenue_dashboard_msg_id": 1577625179649998900,
+    "revenue_total": 5025000,
     "revenue_transactions": [
       {
         "tx_id": "MH35",
@@ -3855,6 +3857,19 @@
         "timestamp": 1796196734,
         "vn_date": "2026-12-02",
         "receipt_msg_id": 1577588190372569212
+      },
+      {
+        "tx_id": "MH69",
+        "amount": 660000,
+        "product": "10B + 4Elytra",
+        "customer_id": 1444147710935564441,
+        "staff_id": 1037272270734901298,
+        "kind": "Đơn Hàng Hoàn Tất",
+        "prev_total": 4365000,
+        "total_after": 5025000,
+        "timestamp": 1796205552,
+        "vn_date": "2026-12-02",
+        "receipt_msg_id": 1577625178207428711
       }
     ],
     "purged_test_txs_mh51_55": true,
@@ -3906,5 +3921,5 @@
       "Thành viên 1533526390614528025 bị Sếp xác nhận là 'đao', cần bỏ qua, không chấp, thái độ ứng xử nhẹ nhàng, bao dung"
     ]
   },
-  "backup_reason": "channel_update_📊・Members: 277"
+  "backup_reason": "revenue_MH69"
 }
