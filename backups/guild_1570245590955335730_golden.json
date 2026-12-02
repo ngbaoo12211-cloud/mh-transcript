@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-02T00:09:20.184526+00:00",
+  "exported_at": "2026-12-02T00:12:07.056523+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -81,7 +81,7 @@
     {
       "old_id": 1572569432906137620,
       "name": "⛏️ ┊ Member",
-      "color": 11127295,
+      "color": 3066993,
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
@@ -388,7 +388,7 @@
     {
       "old_id": 1570245590963720331,
       "name": "🌐 ┊Partners",
-      "color": 7395839,
+      "color": 11561983,
       "hoist": true,
       "mentionable": false,
       "permissions": 0,
@@ -448,7 +448,7 @@
     {
       "old_id": 1572569431236677712,
       "name": "🐉 ┊ VIP Buyer",
-      "color": 15200363,
+      "color": 16187231,
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
@@ -522,7 +522,7 @@
     {
       "old_id": 1572569429483593729,
       "name": "👑 ┊ Owner",
-      "color": 14151254,
+      "color": 11127295,
       "hoist": true,
       "mentionable": true,
       "permissions": 8,
