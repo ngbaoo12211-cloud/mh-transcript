@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-02T11:11:10.715497+00:00",
+  "exported_at": "2026-12-02T11:21:10.771745+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -363,7 +363,8 @@
         1417637684872085618,
         1484611444589723658,
         890101488926486569,
-        1570440100322746380
+        1570440100322746380,
+        1570696377707794452
       ]
     },
     {
@@ -939,7 +940,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 277",
+      "name": "📊・Members: 278",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -3276,6 +3277,18 @@
         "confirmed_at": "2026-12-02T07:32:05.214101+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-02T07:32:12.023632+00:00"
+      },
+      "MH76": {
+        "order_code": "MH76",
+        "san_pham": "<sản_phẩm>",
+        "amount": 0,
+        "memo": "san pham WNTWGQ",
+        "code6": "WNTWGQ",
+        "customer_id": 0,
+        "created_by": 1037272270734901298,
+        "channel_id": 1576231312505700412,
+        "status": "Chờ thanh toán",
+        "created_at": "2026-12-02T11:21:03.268398+00:00"
       }
     },
     "legit_records": [
@@ -3929,5 +3942,5 @@
       "Mọi thao tác Mute, Ban, Unmute, Unban đều PHẢI có sự đồng ý hoặc lệnh trực tiếp từ Sếp Kiếm Tiền Nuôi Gái ! (ID:1037272270734901298). Tuyệt đối không tự ý hành động khi chưa có lệnh!"
     ]
   },
-  "backup_reason": "channel_update_📊・Members: 277"
+  "backup_reason": "channel_update_📊・Members: 278"
 }
