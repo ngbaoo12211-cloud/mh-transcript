@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-02T00:12:07.056523+00:00",
+  "exported_at": "2026-12-02T00:13:39.295333+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -375,7 +375,7 @@
     {
       "old_id": 1572569431261847582,
       "name": "💎 ┊ Booster",
-      "color": 15952096,
+      "color": 10382335,
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
@@ -388,7 +388,7 @@
     {
       "old_id": 1570245590963720331,
       "name": "🌐 ┊Partners",
-      "color": 11561983,
+      "color": 4846462,
       "hoist": true,
       "mentionable": false,
       "permissions": 0,
