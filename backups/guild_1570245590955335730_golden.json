@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-02T06:26:06.123004+00:00",
+  "exported_at": "2026-12-02T07:16:11.702603+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -361,7 +361,8 @@
         1305463435995254794,
         1163221257416871936,
         1417637684872085618,
-        1570696377707794452
+        1570696377707794452,
+        1484611444589723658
       ]
     },
     {
@@ -936,7 +937,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 275",
+      "name": "📊・Members: 276",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1020,7 +1021,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 70",
+      "name": "⭐・Số Legit: 71",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1696,7 +1697,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・70-legit｜vouch-legit",
+      "name": "⭐・71-legit｜vouch-legit",
       "position": 12,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -1729,17 +1730,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         }
@@ -2576,7 +2577,7 @@
   ],
   "store_data": {
     "order_count": 72,
-    "legit_count": 70,
+    "legit_count": 71,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -3416,6 +3417,12 @@
         "customer_id": 1201108178935480404,
         "content": "+1 legit 5000x35 (#MH71)",
         "created_at": "2026-12-02T06:06:51.002825+00:00"
+      },
+      {
+        "index": 71,
+        "customer_id": 1306497488454422549,
+        "content": "+1 legit 5b (#MH72)",
+        "created_at": "2026-12-02T06:26:11.908496+00:00"
       }
     ],
     "giveaways": {},
@@ -3466,7 +3473,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1577566702026231819,
+        "message_id": 1577571571319574609,
         "enabled": true
       }
     },
@@ -3523,7 +3530,7 @@
       "1570245590955335730": {
         "customers": 32,
         "vip": 7,
-        "legits": 70,
+        "legits": 71,
         "orders": 72
       },
       "1575012299914350652": {
@@ -3830,5 +3837,5 @@
       "Thành viên 1533526390614528025 bị Sếp xác nhận là 'đao', cần bỏ qua, không chấp, thái độ ứng xử nhẹ nhàng, bao dung"
     ]
   },
-  "backup_reason": "revenue_MH72"
+  "backup_reason": "channel_update_📊・Members: 276"
 }
