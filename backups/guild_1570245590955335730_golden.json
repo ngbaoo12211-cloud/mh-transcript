@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-02T12:10:52.151902+00:00",
+  "exported_at": "2026-12-02T12:15:41.823354+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -29,9 +29,7 @@
       "mentionable": false,
       "permissions": 0,
       "position": 21,
-      "member_ids": [
-        1338070611951489085
-      ]
+      "member_ids": []
     },
     {
       "old_id": 1570245590955335732,
@@ -1027,7 +1025,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 75",
+      "name": "⭐・Số Legit: 76",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1703,7 +1701,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・75-legit｜vouch-legit",
+      "name": "⭐・76-legit｜vouch-legit",
       "position": 12,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2583,7 +2581,7 @@
   ],
   "store_data": {
     "order_count": 77,
-    "legit_count": 75,
+    "legit_count": 76,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -3312,6 +3310,18 @@
         "confirmed_at": "2026-12-02T12:08:54.405606+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-02T12:10:44.218308+00:00"
+      },
+      "MH78": {
+        "order_code": "MH78",
+        "san_pham": "71m donut",
+        "amount": 20000,
+        "memo": "71m donut D98UU6",
+        "code6": "D98UU6",
+        "customer_id": 1569287987597156384,
+        "created_by": 1037272270734901298,
+        "channel_id": 1577649891621085264,
+        "status": "Chờ thanh toán",
+        "created_at": "2026-12-02T12:12:57.215096+00:00"
       }
     },
     "legit_records": [
@@ -3519,6 +3529,12 @@
         "customer_id": 1529898460172648600,
         "content": "+1 legit Đơn hàng 200k chia 35 (#MH76)",
         "created_at": "2026-12-02T11:43:03.755565+00:00"
+      },
+      {
+        "index": 76,
+        "customer_id": 1338070611951489085,
+        "content": "+1 legit 5.7b (#MH77)",
+        "created_at": "2026-12-02T12:11:14.946466+00:00"
       }
     ],
     "giveaways": {},
@@ -3572,11 +3588,12 @@
       "1577649726986264596": 1529898460172648600,
       "1577649789934501979": 1529898460172648600,
       "1577649891621085264": 1569287987597156384,
-      "1577650505025589328": 1338070611951489085
+      "1577650505025589328": 1338070611951489085,
+      "1577659507147022337": 1201108178935480404
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1577651312894410814,
+        "message_id": 1577658406309728287,
         "enabled": true
       }
     },
@@ -3613,7 +3630,7 @@
       "1338070611951489085": 400000
     },
     "ticket_guild_total_counters": {
-      "1570245590955335730": 78
+      "1570245590955335730": 79
     },
     "welcome_stats_channels": {
       "1570245590955335730": {
@@ -3635,7 +3652,7 @@
       "1570245590955335730": {
         "customers": 34,
         "vip": 7,
-        "legits": 75,
+        "legits": 76,
         "orders": 77
       },
       "1575012299914350652": {
@@ -3959,48 +3976,7 @@
       }
     ],
     "purged_test_txs_mh51_55": true,
-    "ai_standing_rules": [
-      {
-        "id": "anti_scam_slander",
-        "keywords": [
-          "owner scam",
-          "admin scam",
-          "shop scam",
-          "scammer",
-          "chủ shop scam",
-          "chủ shop lừa đảo",
-          "admin lừa đảo",
-          "shop lừa đảo",
-          "scam à",
-          "lùa gà"
-        ],
-        "single_suspect_words": [
-          "scam",
-          "scammer",
-          "lừa đảo"
-        ],
-        "action": "mute",
-        "duration_sec": 600,
-        "delete_msg": true,
-        "description": "Ai vu khống/nói Owner, Admin hoặc Shop scam/scammer/lừa đảo -> Xóa tin & Mute 10 phút"
-      },
-      {
-        "id": "rule_1796180917",
-        "keywords": [
-          "scam",
-          "scammer",
-          "lừa đảo"
-        ],
-        "single_suspect_words": [
-          "scam",
-          "scammer"
-        ],
-        "action": "mute",
-        "duration_sec": 600,
-        "delete_msg": true,
-        "description": "Vu khống Sếp hoặc Shop scam"
-      }
-    ],
+    "ai_standing_rules": [],
     "ai_memories": [
       "Từ giờ mọi lệnh mhmt phải trình bày chi tiết các bước tính toán, không được chỉ đưa ra kết quả cuối cùng.",
       "Thành viên 989724139243843675 (yotbitetobieedasick) là gay (theo xác nhận của Sếp Owner)",
@@ -4010,5 +3986,5 @@
       "Bất kỳ ai chống đối Sếp hoặc bị Sếp chỉ định đều sẽ được cấp role Gay/LGBT như một hình thức đánh dấu đối tượng cần xử lý/trừng phạt."
     ]
   },
-  "backup_reason": "channel_update_=== STAFF CONTROL ==="
+  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
 }
