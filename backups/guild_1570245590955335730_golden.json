@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-02T04:53:47.179875+00:00",
+  "exported_at": "2026-12-02T05:56:01.472351+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -360,7 +360,8 @@
         1444147710935564441,
         1305463435995254794,
         1163221257416871936,
-        1417637684872085618
+        1417637684872085618,
+        883032183869177946
       ]
     },
     {
@@ -935,7 +936,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 274",
+      "name": "📊・Members: 275",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -3729,5 +3730,5 @@
       "Thành viên 1533526390614528025 bị Sếp xác nhận là 'đao', cần bỏ qua, không chấp, thái độ ứng xử nhẹ nhàng, bao dung"
     ]
   },
-  "backup_reason": "channel_update_=== STAFF CONTROL ==="
+  "backup_reason": "channel_update_📊・Members: 275"
 }
