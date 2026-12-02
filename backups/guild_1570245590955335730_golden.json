@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-02T11:22:49.707725+00:00",
+  "exported_at": "2026-12-02T11:36:49.908108+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -3533,7 +3533,8 @@
       "1577564312149565533": 489839668423032842,
       "1577584158102913106": 1484611444589723658,
       "1577587351826473051": 1529898460172648600,
-      "1577646202856673441": 1570696377707794452
+      "1577646202856673441": 1570696377707794452,
+      "1577649726986264596": 1529898460172648600
     },
     "sticky_channels": {
       "1576229419754725426": {
@@ -3573,7 +3574,7 @@
       "1484611444589723658": 105000
     },
     "ticket_guild_total_counters": {
-      "1570245590955335730": 74
+      "1570245590955335730": 75
     },
     "welcome_stats_channels": {
       "1570245590955335730": {
@@ -3940,7 +3941,8 @@
       "Thành viên 989724139243843675 (yotbitetobieedasick) là gay (theo xác nhận của Sếp Owner)",
       "Thành viên 1533526390614528025 bị Sếp xác nhận là 'đao', cần bỏ qua, không chấp, thái độ ứng xử nhẹ nhàng, bao dung",
       "Thành viên BangNee (1198608624080142517) là gay (xác nhận bởi Sếp Owner)",
-      "Mọi thao tác Mute, Ban, Unmute, Unban đều PHẢI có sự đồng ý hoặc lệnh trực tiếp từ Sếp Kiếm Tiền Nuôi Gái ! (ID:1037272270734901298). Tuyệt đối không tự ý hành động khi chưa có lệnh!"
+      "Mọi thao tác Mute, Ban, Unmute, Unban đều PHẢI có sự đồng ý hoặc lệnh trực tiếp từ Sếp Kiếm Tiền Nuôi Gái ! (ID:1037272270734901298). Tuyệt đối không tự ý hành động khi chưa có lệnh!",
+      "Bất kỳ ai chống đối Sếp hoặc bị Sếp chỉ định đều sẽ được cấp role Gay/LGBT như một hình thức đánh dấu đối tượng cần xử lý/trừng phạt."
     ]
   },
   "backup_reason": "channel_update_========== TICKET/LEGIT =========="
