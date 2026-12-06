@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-06T13:58:05.843869+00:00",
+  "exported_at": "2026-12-06T14:10:09.983602+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1071,7 +1071,7 @@
     {
       "old_id": 1576250178573439017,
       "kind": "voice",
-      "name": "📦・Số Đơn: 91",
+      "name": "📦・Số Đơn: 92",
       "position": 4,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1771,7 +1771,7 @@
     {
       "old_id": 1576228759101776135,
       "kind": "text",
-      "name": "📦・order｜91-đơn",
+      "name": "📦・order｜92-đơn",
       "position": 13,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2547,7 +2547,7 @@
     {
       "old_id": 1576257867353165954,
       "kind": "text",
-      "name": "💰・doanh-thu｜5tr3",
+      "name": "💰・doanh-thu｜5tr4",
       "position": 32,
       "parent_old_id": 1576233712851488858,
       "parent_name": "=== STAFF CONTROL ===",
@@ -2572,17 +2572,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 125952,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 125952,
           "deny": 0
         },
@@ -2598,7 +2598,7 @@
     }
   ],
   "store_data": {
-    "order_count": 91,
+    "order_count": 92,
     "legit_count": 84,
     "order_details": {
       "MH1": {
@@ -3424,6 +3424,22 @@
         "confirmed_at": "2026-12-06T08:29:07.782017+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-06T08:29:17.626577+00:00"
+      },
+      "MH92": {
+        "order_code": "MH92",
+        "san_pham": "thu 4b",
+        "amount": 120000,
+        "memo": "thu 4b N7ZRQQ",
+        "code6": "N7ZRQQ",
+        "customer_id": 1529898460172648600,
+        "created_by": 1037272270734901298,
+        "channel_id": 1579134828828434562,
+        "status": "Hoàn thành",
+        "created_at": "2026-12-06T14:09:18.993048+00:00",
+        "confirmed_by": 1037272270734901298,
+        "confirmed_at": "2026-12-06T14:09:23.192079+00:00",
+        "done_by": 1037272270734901298,
+        "done_at": "2026-12-06T14:09:59.841632+00:00"
       }
     },
     "legit_records": [
@@ -3727,7 +3743,7 @@
       "1513870645379989602": 500000,
       "1518248501836775563": 100000,
       "1527583531864293486": 100000,
-      "1529898460172648600": 120000,
+      "1529898460172648600": 240000,
       "1557921269385531433": 100000,
       "1562351076345118730": 500000,
       "1533526390614528025": 36000000000,
@@ -3771,7 +3787,7 @@
         "customers": 38,
         "vip": 7,
         "legits": 84,
-        "orders": 91
+        "orders": 92
       },
       "1575012299914350652": {
         "customers": 20,
@@ -3780,8 +3796,8 @@
         "orders": 35
       }
     },
-    "revenue_dashboard_msg_id": 1579052114099966057,
-    "revenue_total": 5313000,
+    "revenue_dashboard_msg_id": 1579137863604510721,
+    "revenue_total": 5433000,
     "revenue_transactions": [
       {
         "tx_id": "MH35",
@@ -4156,6 +4172,19 @@
         "timestamp": 1796545760,
         "vn_date": "2026-12-06",
         "receipt_msg_id": 1579052112476639264
+      },
+      {
+        "tx_id": "MH92",
+        "amount": 120000,
+        "product": "thu 4b",
+        "customer_id": 1529898460172648600,
+        "staff_id": 1037272270734901298,
+        "kind": "Đơn Hàng Hoàn Tất",
+        "prev_total": 5313000,
+        "total_after": 5433000,
+        "timestamp": 1796566204,
+        "vn_date": "2026-12-06",
+        "receipt_msg_id": 1579137861255561267
       }
     ],
     "purged_test_txs_mh51_55": true,
@@ -4163,5 +4192,5 @@
       "Mọi lệnh Mute/Unmute/Ban/Unban chỉ thực hiện khi có lệnh từ Sếp 1037272270734901298"
     ]
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "revenue_MH92"
 }
