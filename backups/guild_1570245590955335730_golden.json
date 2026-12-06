@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-06T05:29:48.524332+00:00",
+  "exported_at": "2026-12-06T06:31:10.921327+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -373,7 +373,6 @@
         1353241242758025216,
         1367034363467923507,
         895293089432883261,
-        1338070611951489085,
         1073294807532843029,
         1564923617324834968,
         999907510804820019,
@@ -957,7 +956,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 291",
+      "name": "📊・Members: 290",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -4040,5 +4039,5 @@
       "Mọi lệnh Mute/Unmute/Ban/Unban chỉ thực hiện khi có lệnh từ Sếp 1037272270734901298"
     ]
   },
-  "backup_reason": "channel_update_📊・Members: 291"
+  "backup_reason": "channel_update_📊・Members: 290"
 }
