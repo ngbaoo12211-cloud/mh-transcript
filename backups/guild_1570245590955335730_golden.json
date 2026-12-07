@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-07T03:29:11.741641+00:00",
+  "exported_at": "2026-12-07T04:46:06.975263+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -28,7 +28,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 0,
-      "position": 21,
+      "position": 20,
       "member_ids": []
     },
     {
@@ -38,7 +38,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 0,
-      "position": 22,
+      "position": 21,
       "member_ids": []
     },
     {
@@ -48,7 +48,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 0,
-      "position": 23,
+      "position": 22,
       "member_ids": [
         1418913698134622322,
         1513494095559921775,
@@ -65,7 +65,7 @@
       "hoist": false,
       "mentionable": true,
       "permissions": 0,
-      "position": 24,
+      "position": 23,
       "member_ids": []
     },
     {
@@ -75,7 +75,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 0,
-      "position": 25,
+      "position": 24,
       "member_ids": []
     },
     {
@@ -85,7 +85,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
-      "position": 26,
+      "position": 25,
       "member_ids": [
         1122083584665194549,
         1328276720083796028,
@@ -388,7 +388,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 0,
-      "position": 27,
+      "position": 26,
       "member_ids": []
     },
     {
@@ -398,7 +398,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
-      "position": 28,
+      "position": 27,
       "member_ids": [
         1575610615102439472,
         1522158706018750646,
@@ -409,11 +409,11 @@
     {
       "old_id": 1570245590963720331,
       "name": "🌐 ┊Partners",
-      "color": 4846462,
+      "color": 8834815,
       "hoist": true,
       "mentionable": false,
       "permissions": 0,
-      "position": 29,
+      "position": 28,
       "member_ids": [
         1392230296442634303,
         1145261278722527264,
@@ -429,7 +429,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
-      "position": 30,
+      "position": 29,
       "member_ids": [
         1551921638788825198,
         1411293541480792126,
@@ -479,7 +479,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 139690626624,
-      "position": 31,
+      "position": 30,
       "member_ids": [
         1037272270734901298,
         1513870645379989602,
@@ -497,7 +497,7 @@
       "hoist": true,
       "mentionable": true,
       "permissions": 139711606336,
-      "position": 32,
+      "position": 31,
       "member_ids": [
         1037272270734901298
       ]
@@ -509,7 +509,7 @@
       "hoist": true,
       "mentionable": true,
       "permissions": 1239223234242,
-      "position": 33,
+      "position": 32,
       "member_ids": []
     },
     {
@@ -519,7 +519,7 @@
       "hoist": true,
       "mentionable": true,
       "permissions": 1239223234246,
-      "position": 34,
+      "position": 33,
       "member_ids": [
         1037272270734901298
       ]
@@ -531,7 +531,7 @@
       "hoist": false,
       "mentionable": false,
       "permissions": 8864258447638527,
-      "position": 35,
+      "position": 34,
       "member_ids": []
     },
     {
@@ -541,7 +541,7 @@
       "hoist": true,
       "mentionable": false,
       "permissions": 8,
-      "position": 38,
+      "position": 37,
       "member_ids": [
         1533526390614528025,
         898004558922530827
@@ -554,7 +554,7 @@
       "hoist": true,
       "mentionable": true,
       "permissions": 8,
-      "position": 39,
+      "position": 38,
       "member_ids": [
         1037272270734901298
       ]
@@ -4232,5 +4232,5 @@
       "Mọi lệnh Mute/Unmute/Ban/Unban chỉ thực hiện khi có lệnh từ Sếp 1037272270734901298"
     ]
   },
-  "backup_reason": "channel_update_⭐・85-legit｜vouch-legit"
+  "backup_reason": "role_update"
 }
