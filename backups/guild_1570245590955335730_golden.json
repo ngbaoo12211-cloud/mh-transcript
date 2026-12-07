@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-07T12:55:19.372292+00:00",
+  "exported_at": "2026-12-07T13:07:10.091115+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1044,7 +1044,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 89",
+      "name": "⭐・Số Legit: 90",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1772,7 +1772,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・89-legit｜vouch-legit",
+      "name": "⭐・90-legit｜vouch-legit",
       "position": 12,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2652,7 +2652,7 @@
   ],
   "store_data": {
     "order_count": 98,
-    "legit_count": 89,
+    "legit_count": 90,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -3826,6 +3826,12 @@
         "customer_id": 1487113831443595495,
         "content": "+1 legit 1.2b (#MH97)",
         "created_at": "2026-12-07T12:02:49.367405+00:00"
+      },
+      {
+        "index": 90,
+        "customer_id": 297141488360357898,
+        "content": "+1 legit 500m donut (#MH98)",
+        "created_at": "2026-12-07T13:07:05.697768+00:00"
       }
     ],
     "giveaways": {},
@@ -3910,7 +3916,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1579468225207476335,
+        "message_id": 1579484400603627520,
         "enabled": true
       }
     },
@@ -3977,7 +3983,7 @@
       "1570245590955335730": {
         "customers": 40,
         "vip": 7,
-        "legits": 89,
+        "legits": 90,
         "orders": 98
       },
       "1575012299914350652": {
@@ -4462,5 +4468,5 @@
       "Backup_Full_Data_MH_KingStore_2026_12_07"
     ]
   },
-  "backup_reason": "revenue_MH98"
+  "backup_reason": "channel_update_⭐・90-legit｜vouch-legit"
 }
