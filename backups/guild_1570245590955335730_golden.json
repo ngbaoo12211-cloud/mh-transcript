@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-07T04:59:14.384877+00:00",
+  "exported_at": "2026-12-07T06:05:42.388449+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1045,7 +1045,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 85",
+      "name": "⭐・Số Legit: 86",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1073,7 +1073,7 @@
     {
       "old_id": 1576250178573439017,
       "kind": "voice",
-      "name": "📦・Số Đơn: 94",
+      "name": "📦・Số Đơn: 95",
       "position": 4,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1721,7 +1721,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・85-legit｜vouch-legit",
+      "name": "⭐・86-legit｜vouch-legit",
       "position": 12,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -1754,17 +1754,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         }
@@ -1773,7 +1773,7 @@
     {
       "old_id": 1576228759101776135,
       "kind": "text",
-      "name": "📦・order｜94-đơn",
+      "name": "📦・order｜95-đơn",
       "position": 13,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2600,8 +2600,8 @@
     }
   ],
   "store_data": {
-    "order_count": 94,
-    "legit_count": 85,
+    "order_count": 95,
+    "legit_count": 86,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -3474,6 +3474,22 @@
         "confirmed_at": "2026-12-07T04:57:34.441110+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-07T04:59:04.179099+00:00"
+      },
+      "MH95": {
+        "order_code": "MH95",
+        "san_pham": "1elytra",
+        "amount": 65000,
+        "memo": "1elytra V2EYNY",
+        "code6": "V2EYNY",
+        "customer_id": 1306497488454422549,
+        "created_by": 1037272270734901298,
+        "channel_id": 1579225979900006580,
+        "status": "Hoàn thành",
+        "created_at": "2026-12-07T05:18:31.848034+00:00",
+        "confirmed_by": 1037272270734901298,
+        "confirmed_at": "2026-12-07T06:05:04.928449+00:00",
+        "done_by": 1037272270734901298,
+        "done_at": "2026-12-07T06:05:35.075359+00:00"
       }
     },
     "legit_records": [
@@ -3687,6 +3703,12 @@
         "customer_id": 1522242309700325481,
         "content": "+1 legit 1elytra (#MH93)",
         "created_at": "2026-12-07T03:29:07.591925+00:00"
+      },
+      {
+        "index": 86,
+        "customer_id": 1418228716949209091,
+        "content": "+1 legit 628m (#MH94)",
+        "created_at": "2026-12-07T04:59:17.206894+00:00"
       }
     ],
     "giveaways": {},
@@ -3766,7 +3788,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1579338949883600948,
+        "message_id": 1579361638354649169,
         "enabled": true
       }
     },
@@ -3794,7 +3816,7 @@
       "1444147710935564441": 675000,
       "1487113831443595495": 110000,
       "1388468024276684994": 20000,
-      "1306497488454422549": 70000,
+      "1306497488454422549": 135000,
       "1201108178935480404": 323000,
       "1170668993682620449": 30000,
       "1551921638788825198": 100000,
@@ -3831,8 +3853,8 @@
       "1570245590955335730": {
         "customers": 39,
         "vip": 7,
-        "legits": 85,
-        "orders": 94
+        "legits": 86,
+        "orders": 95
       },
       "1575012299914350652": {
         "customers": 20,
@@ -3841,8 +3863,8 @@
         "orders": 35
       }
     },
-    "revenue_dashboard_msg_id": 1579361606624616489,
-    "revenue_total": 5520001,
+    "revenue_dashboard_msg_id": 1579378334951800894,
+    "revenue_total": 5585001,
     "revenue_transactions": [
       {
         "tx_id": "MH35",
@@ -4256,6 +4278,19 @@
         "timestamp": 1796619549,
         "vn_date": "2026-12-07",
         "receipt_msg_id": 1579361604540309545
+      },
+      {
+        "tx_id": "MH95",
+        "amount": 65000,
+        "product": "1elytra",
+        "customer_id": 1306497488454422549,
+        "staff_id": 1037272270734901298,
+        "kind": "Đơn Hàng Hoàn Tất",
+        "prev_total": 5520001,
+        "total_after": 5585001,
+        "timestamp": 1796623537,
+        "vn_date": "2026-12-07",
+        "receipt_msg_id": 1579378332607184918
       }
     ],
     "purged_test_txs_mh51_55": true,
@@ -4263,5 +4298,5 @@
       "Mọi lệnh Mute/Unmute/Ban/Unban chỉ thực hiện khi có lệnh từ Sếp 1037272270734901298"
     ]
   },
-  "backup_reason": "revenue_MH94"
+  "backup_reason": "revenue_MH95"
 }
