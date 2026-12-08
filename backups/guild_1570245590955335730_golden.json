@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-08T11:04:56.239130+00:00",
+  "exported_at": "2026-12-08T11:10:52.062169+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1656,58 +1656,6 @@
           "target_id": 1572569431228420187,
           "role_name": "🛡️ ┊ Admins",
           "managed": false,
-          "allow": 388160,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569429483593729,
-          "role_name": "👑 ┊ Owner",
-          "managed": false,
-          "allow": 388160,
-          "deny": 0
-        }
-      ]
-    },
-    {
-      "old_id": 1579407145470926938,
-      "kind": "text",
-      "name": "☠️-deal-acc-blox-fruit",
-      "position": 61,
-      "parent_old_id": 1576224251382595815,
-      "parent_name": "==========  SHOP/STOCK ==========",
-      "topic": "",
-      "nsfw": false,
-      "slowmode_delay": 0,
-      "overwrites": [
-        {
-          "kind": "everyone",
-          "target_id": 1570245590955335730,
-          "role_name": "@everyone",
-          "allow": 2147550208,
-          "deny": 377957255232
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
-          "allow": 388160,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431098392642,
-          "role_name": "💼 ┊ Seller • Staff",
-          "managed": false,
-          "allow": 388160,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
           "allow": 388160,
           "deny": 0
         },
@@ -3628,15 +3576,15 @@
       },
       "MH101": {
         "order_code": "MH101",
-        "san_pham": "2b",
-        "amount": 70000,
-        "memo": "2b 7MFLP7",
-        "code6": "7MFLP7",
-        "customer_id": 1306497488454422549,
+        "san_pham": "571m",
+        "amount": 20000,
+        "memo": "571m DWDXQY",
+        "code6": "DWDXQY",
+        "customer_id": 1551921638788825198,
         "created_by": 1037272270734901298,
-        "channel_id": 1579815133205626930,
+        "channel_id": 1579816027523653693,
         "status": "Chờ thanh toán",
-        "created_at": "2026-12-08T11:02:13.193133+00:00"
+        "created_at": "2026-12-08T11:10:13.386433+00:00"
       }
     },
     "legit_records": [
@@ -3973,7 +3921,9 @@
       "1579713619611090975": 1193890564958064660,
       "1579770450857168966": 916676746185670656,
       "1579815133205626930": 1306497488454422549,
-      "1579816027523653693": 1551921638788825198
+      "1579816027523653693": 1551921638788825198,
+      "1579816323305701536": 1176070069286092918,
+      "1579816338317250695": 1176070069286092918
     },
     "sticky_channels": {
       "1576229419754725426": {
@@ -4023,7 +3973,7 @@
       "916676746185670656": 10000
     },
     "ticket_guild_total_counters": {
-      "1570245590955335730": 129
+      "1570245590955335730": 131
     },
     "welcome_stats_channels": {
       "1570245590955335730": {
@@ -4556,5 +4506,5 @@
       "Backup_Full_Data_MH_KingStore_2026_12_07"
     ]
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "whitelisted_channel_delete"
 }
