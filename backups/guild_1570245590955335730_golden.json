@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-09T13:32:44.923994+00:00",
+  "exported_at": "2026-12-09T13:39:28.945512+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -386,7 +386,8 @@
         1536362738345844827,
         1575362554769969242,
         1418190208620564542,
-        1523263766731690055
+        1523263766731690055,
+        1121768188464611409
       ]
     },
     {
@@ -975,7 +976,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 302",
+      "name": "📊・Members: 303",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1900,6 +1901,96 @@
           "role_name": "🔨 ┊ Mods",
           "managed": false,
           "allow": 2147601408,
+          "deny": 0
+        }
+      ]
+    },
+    {
+      "old_id": 1579816338317250695,
+      "kind": "text",
+      "name": "nguon-sell-donut",
+      "position": 67,
+      "parent_old_id": 1576237686023262338,
+      "parent_name": "========== TICKET/LEGIT ==========",
+      "topic": "",
+      "nsfw": false,
+      "slowmode_delay": 0,
+      "overwrites": [
+        {
+          "kind": "everyone",
+          "target_id": 1570245590955335730,
+          "role_name": "@everyone",
+          "allow": 0,
+          "deny": 1024
+        },
+        {
+          "kind": "role",
+          "target_id": 1570245590980493367,
+          "role_name": "</> ┊Developers",
+          "managed": false,
+          "allow": 11264,
+          "deny": 0
+        },
+        {
+          "kind": "member",
+          "target_id": 1575012241248354324,
+          "allow": 3088,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431098392642,
+          "role_name": "💼 ┊ Seller • Staff",
+          "managed": false,
+          "allow": 11264,
+          "deny": 0
+        },
+        {
+          "kind": "member",
+          "target_id": 898004558922530827,
+          "allow": 11264,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
+          "allow": 11264,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569429483593729,
+          "role_name": "👑 ┊ Owner",
+          "managed": false,
+          "allow": 11264,
+          "deny": 0
+        },
+        {
+          "kind": "member",
+          "target_id": 1037272270734901298,
+          "allow": 11264,
+          "deny": 0
+        },
+        {
+          "kind": "member",
+          "target_id": 1533526390614528025,
+          "allow": 11264,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431509311508,
+          "role_name": "🔨 ┊ Mods",
+          "managed": false,
+          "allow": 11264,
+          "deny": 0
+        },
+        {
+          "kind": "member",
+          "target_id": 1176070069286092918,
+          "allow": 101376,
           "deny": 0
         }
       ]
@@ -4764,5 +4855,5 @@
       "Backup_Full_Data_MH_KingStore_2026_12_07"
     ]
   },
-  "backup_reason": "revenue_MH108"
+  "backup_reason": "channel_update_📊・Members: 303"
 }
