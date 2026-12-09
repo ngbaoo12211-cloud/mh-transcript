@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-09T13:46:44.875834+00:00",
+  "exported_at": "2026-12-09T15:01:18.223852+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -3820,6 +3820,18 @@
         "confirmed_at": "2026-12-09T13:42:02.486931+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-09T13:42:08.831862+00:00"
+      },
+      "MH110": {
+        "order_code": "MH110",
+        "san_pham": "4b",
+        "amount": 140000,
+        "memo": "4b YJ2N72",
+        "code6": "YJ2N72",
+        "customer_id": 1306497488454422549,
+        "created_by": 1037272270734901298,
+        "channel_id": 1580219135982575616,
+        "status": "Chờ thanh toán",
+        "created_at": "2026-12-09T13:47:14.092603+00:00"
       }
     },
     "legit_records": [
@@ -4888,5 +4900,5 @@
       "Backup_Full_Data_MH_KingStore_2026_12_07"
     ]
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "role_create_Auto Boosts V2"
 }
