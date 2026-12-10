@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-10T09:59:44.594493+00:00",
+  "exported_at": "2026-12-10T10:11:39.286889+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -389,7 +389,8 @@
         1121768188464611409,
         940569703565377576,
         1045319942062477463,
-        1370200003137634406
+        1370200003137634406,
+        1245355761245093899
       ]
     },
     {
@@ -981,7 +982,7 @@
     {
       "old_id": 1576250164908400673,
       "kind": "voice",
-      "name": "📊・Members: 305",
+      "name": "📊・Members: 306",
       "position": 0,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -3840,6 +3841,20 @@
         "confirmed_at": "2026-12-09T16:51:37.474537+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-09T16:53:24.086723+00:00"
+      },
+      "MH111": {
+        "order_code": "MH111",
+        "san_pham": "thu 1b donut",
+        "amount": 200000,
+        "memo": "thu 1b donut 7YAN88",
+        "code6": "7YAN88",
+        "customer_id": 1176070069286092918,
+        "created_by": 1037272270734901298,
+        "channel_id": 1579816338317250695,
+        "status": "Đang xử lý",
+        "created_at": "2026-12-10T10:08:14.013711+00:00",
+        "confirmed_by": 1037272270734901298,
+        "confirmed_at": "2026-12-10T10:08:17.904984+00:00"
       }
     },
     "legit_records": [
@@ -4940,5 +4955,5 @@
       "Backup_Full_Data_MH_KingStore_2026_12_07"
     ]
   },
-  "backup_reason": "channel_update_📊・Members: 305"
+  "backup_reason": "channel_update_📊・Members: 306"
 }
