@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-10T13:29:56.077499+00:00",
+  "exported_at": "2026-12-11T04:15:30.926610+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1650,14 +1650,14 @@
           "kind": "everyone",
           "target_id": 1570245590955335730,
           "role_name": "@everyone",
-          "allow": 2147550208,
-          "deny": 377957255232
+          "allow": 2147549184,
+          "deny": 377957256256
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         },
@@ -1671,9 +1671,9 @@
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 388160,
           "deny": 0
         },
@@ -1726,6 +1726,58 @@
           "target_id": 1576241318118690879,
           "role_name": "👑 ┊ MH-KingStore Bot",
           "managed": true,
+          "allow": 388160,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569429483593729,
+          "role_name": "👑 ┊ Owner",
+          "managed": false,
+          "allow": 388160,
+          "deny": 0
+        }
+      ]
+    },
+    {
+      "old_id": 1580800156914155540,
+      "kind": "text",
+      "name": "☑️-deal-acc-bloxfruit",
+      "position": 34,
+      "parent_old_id": 1576224251382595815,
+      "parent_name": "==========  SHOP/STOCK ==========",
+      "topic": "",
+      "nsfw": false,
+      "slowmode_delay": 0,
+      "overwrites": [
+        {
+          "kind": "everyone",
+          "target_id": 1570245590955335730,
+          "role_name": "@everyone",
+          "allow": 2147550208,
+          "deny": 377957255232
+        },
+        {
+          "kind": "role",
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
+          "allow": 388160,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431098392642,
+          "role_name": "💼 ┊ Seller • Staff",
+          "managed": false,
+          "allow": 388160,
+          "deny": 0
+        },
+        {
+          "kind": "role",
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 388160,
           "deny": 0
         },
