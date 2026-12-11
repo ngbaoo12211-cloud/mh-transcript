@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-11T12:51:46.587264+00:00",
+  "exported_at": "2026-12-11T12:53:26.772575+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1072,7 +1072,7 @@
     {
       "old_id": 1576250175188508904,
       "kind": "voice",
-      "name": "⭐・Số Legit: 99",
+      "name": "⭐・Số Legit: 100",
       "position": 3,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1800,7 +1800,7 @@
     {
       "old_id": 1576229419754725426,
       "kind": "text",
-      "name": "⭐・99-legit｜vouch-legit",
+      "name": "⭐・100-legit｜vouch-legit",
       "position": 13,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2766,63 +2766,11 @@
           "deny": 0
         }
       ]
-    },
-    {
-      "old_id": 1580800156914155540,
-      "kind": "text",
-      "name": "☑️-deal-acc-bloxfruit",
-      "position": 32,
-      "parent_old_id": 1576233712851488858,
-      "parent_name": "=== STAFF CONTROL ===",
-      "topic": "",
-      "nsfw": false,
-      "slowmode_delay": 0,
-      "overwrites": [
-        {
-          "kind": "everyone",
-          "target_id": 1570245590955335730,
-          "role_name": "@everyone",
-          "allow": 2147550208,
-          "deny": 377957255232
-        },
-        {
-          "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
-          "allow": 388160,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431098392642,
-          "role_name": "💼 ┊ Seller • Staff",
-          "managed": false,
-          "allow": 388160,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
-          "allow": 388160,
-          "deny": 0
-        },
-        {
-          "kind": "role",
-          "target_id": 1572569429483593729,
-          "role_name": "👑 ┊ Owner",
-          "managed": false,
-          "allow": 388160,
-          "deny": 0
-        }
-      ]
     }
   ],
   "store_data": {
     "order_count": 115,
-    "legit_count": 99,
+    "legit_count": 100,
     "order_details": {
       "MH1": {
         "order_code": "MH1",
@@ -4328,6 +4276,12 @@
         "customer_id": 937994259687157811,
         "content": "+1 legit 1elytra (#MH114)",
         "created_at": "2026-12-11T11:30:25.695538+00:00"
+      },
+      {
+        "index": 100,
+        "customer_id": 1306497488454422549,
+        "content": "+1 legit 4b (#MH115)",
+        "created_at": "2026-12-11T12:52:19.817041+00:00"
       }
     ],
     "giveaways": {},
@@ -4443,7 +4397,7 @@
     },
     "sticky_channels": {
       "1576229419754725426": {
-        "message_id": 1580909626054942814,
+        "message_id": 1580930235980054560,
         "enabled": true
       }
     },
@@ -4520,7 +4474,7 @@
       "1570245590955335730": {
         "customers": 50,
         "vip": 8,
-        "legits": 99,
+        "legits": 100,
         "orders": 115
       },
       "1575012299914350652": {
@@ -5226,5 +5180,5 @@
       "Backup_Full_Data_MH_KingStore_2026_12_07"
     ]
   },
-  "backup_reason": "revenue_MH115"
+  "backup_reason": "whitelisted_channel_delete"
 }
