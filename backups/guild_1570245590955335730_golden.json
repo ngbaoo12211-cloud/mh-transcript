@@ -1,6 +1,6 @@
 {
   "schema": "mh_king_store_full_backup_v1",
-  "exported_at": "2026-12-11T07:24:20.809724+00:00",
+  "exported_at": "2026-12-11T07:32:59.500156+00:00",
   "guild": {
     "old_id": 1570245590955335730,
     "name": "MH-KING STORE | GIVE 3B KINGMC",
@@ -1096,7 +1096,7 @@
     {
       "old_id": 1576250178573439017,
       "kind": "voice",
-      "name": "📦・Số Đơn: 112",
+      "name": "📦・Số Đơn: 113",
       "position": 4,
       "parent_old_id": 1576244050045042789,
       "parent_name": "Stats server",
@@ -1848,7 +1848,7 @@
     {
       "old_id": 1576228759101776135,
       "kind": "text",
-      "name": "📦・order｜112-đơn",
+      "name": "📦・order｜113-đơn",
       "position": 14,
       "parent_old_id": 1576237686023262338,
       "parent_name": "========== TICKET/LEGIT ==========",
@@ -2714,7 +2714,7 @@
     {
       "old_id": 1576257867353165954,
       "kind": "text",
-      "name": "💰・doanh-thu｜7tr6",
+      "name": "💰・doanh-thu｜7tr7",
       "position": 31,
       "parent_old_id": 1576233712851488858,
       "parent_name": "=== STAFF CONTROL ===",
@@ -2739,17 +2739,17 @@
         },
         {
           "kind": "role",
-          "target_id": 1576241318118690879,
-          "role_name": "👑 ┊ MH-KingStore Bot",
-          "managed": true,
+          "target_id": 1572569431228420187,
+          "role_name": "🛡️ ┊ Admins",
+          "managed": false,
           "allow": 125952,
           "deny": 0
         },
         {
           "kind": "role",
-          "target_id": 1572569431228420187,
-          "role_name": "🛡️ ┊ Admins",
-          "managed": false,
+          "target_id": 1576241318118690879,
+          "role_name": "👑 ┊ MH-KingStore Bot",
+          "managed": true,
           "allow": 125952,
           "deny": 0
         },
@@ -2817,7 +2817,7 @@
     }
   ],
   "store_data": {
-    "order_count": 112,
+    "order_count": 113,
     "legit_count": 97,
     "order_details": {
       "MH1": {
@@ -3979,6 +3979,22 @@
         "confirmed_at": "2026-12-11T06:53:39.491580+00:00",
         "done_by": 1037272270734901298,
         "done_at": "2026-12-11T06:53:45.508873+00:00"
+      },
+      "MH113": {
+        "order_code": "MH113",
+        "san_pham": "1elytra",
+        "amount": 60000,
+        "memo": "1elytra H2A53B",
+        "code6": "H2A53B",
+        "customer_id": 726630501804408865,
+        "created_by": 1037272270734901298,
+        "channel_id": 1580847677011267656,
+        "status": "Hoàn thành",
+        "created_at": "2026-12-11T07:25:58.019555+00:00",
+        "confirmed_by": 1037272270734901298,
+        "confirmed_at": "2026-12-11T07:27:30.788880+00:00",
+        "done_by": 1037272270734901298,
+        "done_at": "2026-12-11T07:32:51.135918+00:00"
       }
     },
     "legit_records": [
@@ -4428,7 +4444,8 @@
       "1559559249497956476": 87000,
       "1176070069286092918": 380000,
       "1121768188464611409": 70000,
-      "940569703565377576": 70000
+      "940569703565377576": 70000,
+      "726630501804408865": 60000
     },
     "ticket_guild_total_counters": {
       "1570245590955335730": 152
@@ -4454,7 +4471,7 @@
         "customers": 49,
         "vip": 8,
         "legits": 97,
-        "orders": 112
+        "orders": 113
       },
       "1575012299914350652": {
         "customers": 20,
@@ -4463,8 +4480,8 @@
         "orders": 35
       }
     },
-    "revenue_dashboard_msg_id": 1580840014319853620,
-    "revenue_total": 7653001,
+    "revenue_dashboard_msg_id": 1580849850847862979,
+    "revenue_total": 7713001,
     "revenue_transactions": [
       {
         "tx_id": "MH35",
@@ -5112,6 +5129,19 @@
         "timestamp": 1796972028,
         "vn_date": "2026-12-11",
         "receipt_msg_id": 1580840011274784898
+      },
+      {
+        "tx_id": "MH113",
+        "amount": 60000,
+        "product": "1elytra",
+        "customer_id": 726630501804408865,
+        "staff_id": 1037272270734901298,
+        "kind": "Đơn Hàng Hoàn Tất",
+        "prev_total": 7653001,
+        "total_after": 7713001,
+        "timestamp": 1796974373,
+        "vn_date": "2026-12-11",
+        "receipt_msg_id": 1580849847563456528
       }
     ],
     "purged_test_txs_mh51_55": true,
@@ -5120,5 +5150,5 @@
       "Backup_Full_Data_MH_KingStore_2026_12_07"
     ]
   },
-  "backup_reason": "channel_update_========== TICKET/LEGIT =========="
+  "backup_reason": "revenue_MH113"
 }
